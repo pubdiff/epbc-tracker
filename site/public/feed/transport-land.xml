@@ -6,8 +6,15 @@
     <atom:link href="https://pubdiff.github.io/epbc-tracker/feed/transport-land.xml" rel="self" type="application/rss+xml" />
     <description>EPBC Act referral changes in the Transport - Land category.</description>
     <language>en-au</language>
-    <lastBuildDate>Thu, 03 Dec 2026 20:29:15 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 08:46:20 GMT</lastBuildDate>
     <copyright>EPBC referrals data © Commonwealth of Australia (DCCEEW). Feed CC-BY-4.0 pubdiff.</copyright>
+    <item>
+      <title>New referral: North Johnstone River Bridge Replacement</title>
+      <link>https://pubdiff.github.io/epbc-tracker/r/2026-10786</link>
+      <guid isPermaLink="false">urn:epbc-tracker:added:2026/10786:2026-12-10</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Reference 2026/10786 - Jurisdiction: QLD - Category: Transport - Land - Type: Referral (S68) - Status: Referral Decision - Open for Public Comment</description>
+    </item>
     <item>
       <title>New referral: Old Gympie Road Upgrade</title>
       <link>https://pubdiff.github.io/epbc-tracker/r/2026-10577</link>

@@ -7,6 +7,45 @@
   "language": "en-AU",
   "items": [
     {
+      "id": "urn:epbc-tracker:added:2026/10720:2026-12-10",
+      "url": "https://pubdiff.github.io/epbc-tracker/r/2026-10720",
+      "title": "New referral: North Pine Dam Improvement Project – Concrete Dam, Primary Spillway and Auxiliary Spillway Package",
+      "content_text": "Reference 2026/10720 - Jurisdiction: QLD - Category: Water Management and Use - Type: Referral (S68) - Status: Awaiting Delegate Decision",
+      "content_html": "<p>Reference 2026/10720 - Jurisdiction: QLD - Category: Water Management and Use - Type: Referral (S68) - Status: Awaiting Delegate Decision</p>",
+      "date_published": "2026-12-10T00:00:00Z",
+      "tags": [
+        "added",
+        "QLD",
+        "Water Management and Use"
+      ]
+    },
+    {
+      "id": "urn:epbc-tracker:added:2026/10778:2026-12-10",
+      "url": "https://pubdiff.github.io/epbc-tracker/r/2026-10778",
+      "title": "New referral: Walford Creek Project",
+      "content_text": "Reference 2026/10778 - Jurisdiction: QLD - Category: Mining - Type: Referral (S68) - Status: Referral Decision - Open for Public Comment",
+      "content_html": "<p>Reference 2026/10778 - Jurisdiction: QLD - Category: Mining - Type: Referral (S68) - Status: Referral Decision - Open for Public Comment</p>",
+      "date_published": "2026-12-10T00:00:00Z",
+      "tags": [
+        "added",
+        "QLD",
+        "Mining"
+      ]
+    },
+    {
+      "id": "urn:epbc-tracker:added:2026/10786:2026-12-10",
+      "url": "https://pubdiff.github.io/epbc-tracker/r/2026-10786",
+      "title": "New referral: North Johnstone River Bridge Replacement",
+      "content_text": "Reference 2026/10786 - Jurisdiction: QLD - Category: Transport - Land - Type: Referral (S68) - Status: Referral Decision - Open for Public Comment",
+      "content_html": "<p>Reference 2026/10786 - Jurisdiction: QLD - Category: Transport - Land - Type: Referral (S68) - Status: Referral Decision - Open for Public Comment</p>",
+      "date_published": "2026-12-10T00:00:00Z",
+      "tags": [
+        "added",
+        "QLD",
+        "Transport - Land"
+      ]
+    },
+    {
       "id": "urn:epbc-tracker:added:2026/10577:2026-11-12",
       "url": "https://pubdiff.github.io/epbc-tracker/r/2026-10577",
       "title": "New referral: Old Gympie Road Upgrade",

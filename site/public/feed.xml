@@ -6,8 +6,78 @@
     <atom:link href="https://pubdiff.github.io/epbc-tracker/feed.xml" rel="self" type="application/rss+xml" />
     <description>Weekly diff of every EPBC Act referral. Tracks new submissions, decisions, and status changes. A pubdiff tracker.</description>
     <language>en-au</language>
-    <lastBuildDate>Thu, 03 Dec 2026 20:29:15 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 08:46:20 GMT</lastBuildDate>
     <copyright>EPBC referrals data © Commonwealth of Australia (DCCEEW). Feed CC-BY-4.0 pubdiff.</copyright>
+    <item>
+      <title>New referral: North Pine Dam Improvement Project – Concrete Dam, Primary Spillway and Auxiliary Spillway Package</title>
+      <link>https://pubdiff.github.io/epbc-tracker/r/2026-10720</link>
+      <guid isPermaLink="false">urn:epbc-tracker:added:2026/10720:2026-12-10</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Reference 2026/10720 - Jurisdiction: QLD - Category: Water Management and Use - Type: Referral (S68) - Status: Awaiting Delegate Decision</description>
+    </item>
+    <item>
+      <title>New referral: Lot 912 Midland Road, Bushmead Residential Development</title>
+      <link>https://pubdiff.github.io/epbc-tracker/r/2026-10775</link>
+      <guid isPermaLink="false">urn:epbc-tracker:added:2026/10775:2026-12-10</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Reference 2026/10775 - Jurisdiction: WA - Category: Residential Development - Type: Referral (S68) - Status: Referral Decision - Open for Public Comment</description>
+    </item>
+    <item>
+      <title>New referral: Walford Creek Project</title>
+      <link>https://pubdiff.github.io/epbc-tracker/r/2026-10778</link>
+      <guid isPermaLink="false">urn:epbc-tracker:added:2026/10778:2026-12-10</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Reference 2026/10778 - Jurisdiction: QLD - Category: Mining - Type: Referral (S68) - Status: Referral Decision - Open for Public Comment</description>
+    </item>
+    <item>
+      <title>New referral: Black Hill Industrial Development (Stage 1)</title>
+      <link>https://pubdiff.github.io/epbc-tracker/r/2026-10785</link>
+      <guid isPermaLink="false">urn:epbc-tracker:added:2026/10785:2026-12-10</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Reference 2026/10785 - Jurisdiction: NSW - Category: Commercial Development - Type: Referral (S68) - Status: Referral Decision - Open for Public Comment</description>
+    </item>
+    <item>
+      <title>New referral: North Johnstone River Bridge Replacement</title>
+      <link>https://pubdiff.github.io/epbc-tracker/r/2026-10786</link>
+      <guid isPermaLink="false">urn:epbc-tracker:added:2026/10786:2026-12-10</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Reference 2026/10786 - Jurisdiction: QLD - Category: Transport - Land - Type: Referral (S68) - Status: Referral Decision - Open for Public Comment</description>
+    </item>
+    <item>
+      <title>New referral: Mara Team Testing_Variation to conditons flows</title>
+      <link>https://pubdiff.github.io/epbc-tracker/r/2026-10795</link>
+      <guid isPermaLink="false">urn:epbc-tracker:added:2026/10795:2026-12-10</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Reference 2026/10795 - Jurisdiction: NSW - Category: Commonwealth - Type: Referral (S68) - Status: Cancelled</description>
+    </item>
+    <item>
+      <title>New referral: Mara Team Testing NCA PM 1</title>
+      <link>https://pubdiff.github.io/epbc-tracker/r/2026-10796</link>
+      <guid isPermaLink="false">urn:epbc-tracker:added:2026/10796:2026-12-10</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Reference 2026/10796 - Jurisdiction: NSW - Category: Commonwealth - Type: Referral (S68) - Status: Cancelled</description>
+    </item>
+    <item>
+      <title>New referral: Mara Team Testing NCA PM 2</title>
+      <link>https://pubdiff.github.io/epbc-tracker/r/2026-10797</link>
+      <guid isPermaLink="false">urn:epbc-tracker:added:2026/10797:2026-12-10</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Reference 2026/10797 - Jurisdiction: CM - Category: Commonwealth - Type: Referral (S68) - Status: Cancelled</description>
+    </item>
+    <item>
+      <title>Approval Decision made: 2017/8096</title>
+      <link>https://pubdiff.github.io/epbc-tracker/r/2017-8096</link>
+      <guid isPermaLink="false">urn:epbc-tracker:change:2017/8096:2026-12-10:2</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+      <description>2017/8096 - status: &quot;S132 - Awaiting Information&quot; → &quot;Approval Decision made&quot;; stage: &quot;Approval&quot; → &quot;Post-Approval&quot;</description>
+    </item>
+    <item>
+      <title>Approval Decision made: 2020/8782</title>
+      <link>https://pubdiff.github.io/epbc-tracker/r/2020-8782</link>
+      <guid isPermaLink="false">urn:epbc-tracker:change:2020/8782:2026-12-10:2</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+      <description>2020/8782 - status: &quot;Final Preliminary Documentation Published&quot; → &quot;Approval Decision made&quot;; stage: &quot;Approval&quot; → &quot;Post-Approval&quot;</description>
+    </item>
     <item>
       <title>New referral: Point Cook Industrial and Commercial subdivision</title>
       <link>https://pubdiff.github.io/epbc-tracker/r/2025-10184</link>
@@ -637,76 +707,6 @@
       <guid isPermaLink="false">urn:epbc-tracker:change:2024/09936:2026-11-12:1</guid>
       <pubDate>Thu, 12 Nov 2026 00:00:00 GMT</pubDate>
       <description>2024/09936 - status: &quot;Assessment Approach Determined&quot; → &quot;Under Assessment&quot;</description>
-    </item>
-    <item>
-      <title>Approval Decision made: 2024/09948</title>
-      <link>https://pubdiff.github.io/epbc-tracker/r/2024-09948</link>
-      <guid isPermaLink="false">urn:epbc-tracker:change:2024/09948:2026-11-12:2</guid>
-      <pubDate>Thu, 12 Nov 2026 00:00:00 GMT</pubDate>
-      <description>2024/09948 - status: &quot;Awaiting additional information&quot; → &quot;Approval Decision made&quot;; stage: &quot;Approval&quot; → &quot;Post-Approval&quot;</description>
-    </item>
-    <item>
-      <title>Approval Decision made: 2024/09955</title>
-      <link>https://pubdiff.github.io/epbc-tracker/r/2024-09955</link>
-      <guid isPermaLink="false">urn:epbc-tracker:change:2024/09955:2026-11-12:2</guid>
-      <pubDate>Thu, 12 Nov 2026 00:00:00 GMT</pubDate>
-      <description>2024/09955 - status: &quot;Under Assessment&quot; → &quot;Approval Decision made&quot;; stage: &quot;Assessment&quot; → &quot;Post-Approval&quot;</description>
-    </item>
-    <item>
-      <title>Approval Decision made: 2024/09956</title>
-      <link>https://pubdiff.github.io/epbc-tracker/r/2024-09956</link>
-      <guid isPermaLink="false">urn:epbc-tracker:change:2024/09956:2026-11-12:2</guid>
-      <pubDate>Thu, 12 Nov 2026 00:00:00 GMT</pubDate>
-      <description>2024/09956 - status: &quot;Considering Final Decision&quot; → &quot;Approval Decision made&quot;; stage: &quot;Assessment&quot; → &quot;Post-Approval&quot;</description>
-    </item>
-    <item>
-      <title>Under Assessment: 2024/09961</title>
-      <link>https://pubdiff.github.io/epbc-tracker/r/2024-09961</link>
-      <guid isPermaLink="false">urn:epbc-tracker:change:2024/09961:2026-11-12:1</guid>
-      <pubDate>Thu, 12 Nov 2026 00:00:00 GMT</pubDate>
-      <description>2024/09961 - status: &quot;Assessment Commenced&quot; → &quot;Under Assessment&quot;</description>
-    </item>
-    <item>
-      <title>Under Assessment: 2024/09976</title>
-      <link>https://pubdiff.github.io/epbc-tracker/r/2024-09976</link>
-      <guid isPermaLink="false">urn:epbc-tracker:change:2024/09976:2026-11-12:1</guid>
-      <pubDate>Thu, 12 Nov 2026 00:00:00 GMT</pubDate>
-      <description>2024/09976 - status: &quot;Assessment Commenced&quot; → &quot;Under Assessment&quot;</description>
-    </item>
-    <item>
-      <title>Approval Decision made: 2024/09978</title>
-      <link>https://pubdiff.github.io/epbc-tracker/r/2024-09978</link>
-      <guid isPermaLink="false">urn:epbc-tracker:change:2024/09978:2026-11-12:2</guid>
-      <pubDate>Thu, 12 Nov 2026 00:00:00 GMT</pubDate>
-      <description>2024/09978 - status: &quot;Considering Final Decision&quot; → &quot;Approval Decision made&quot;; stage: &quot;Assessment&quot; → &quot;Post-Approval&quot;</description>
-    </item>
-    <item>
-      <title>Referral Decision Made: 2024/09985</title>
-      <link>https://pubdiff.github.io/epbc-tracker/r/2024-09985</link>
-      <guid isPermaLink="false">urn:epbc-tracker:change:2024/09985:2026-11-12:2</guid>
-      <pubDate>Thu, 12 Nov 2026 00:00:00 GMT</pubDate>
-      <description>2024/09985 - status: &quot;Reconsideration Requested&quot; → &quot;Referral Decision Made&quot;; stage: &quot;Assessment&quot; → &quot;Referral Decision&quot;</description>
-    </item>
-    <item>
-      <title>Draft documentation published - Open for Public Comment: 2024/10002</title>
-      <link>https://pubdiff.github.io/epbc-tracker/r/2024-10002</link>
-      <guid isPermaLink="false">urn:epbc-tracker:change:2024/10002:2026-11-12:1</guid>
-      <pubDate>Thu, 12 Nov 2026 00:00:00 GMT</pubDate>
-      <description>2024/10002 - status: &quot;Under Assessment&quot; → &quot;Draft documentation published - Open for Public Comment&quot;</description>
-    </item>
-    <item>
-      <title>Considering Variation to Proposal: 2024/10050</title>
-      <link>https://pubdiff.github.io/epbc-tracker/r/2024-10050</link>
-      <guid isPermaLink="false">urn:epbc-tracker:change:2024/10050:2026-11-12:1</guid>
-      <pubDate>Thu, 12 Nov 2026 00:00:00 GMT</pubDate>
-      <description>2024/10050 - status: &quot;Assessment Approach Determined&quot; → &quot;Considering Variation to Proposal&quot;</description>
-    </item>
-    <item>
-      <title>Considering Final Decision: 2024/10068</title>
-      <link>https://pubdiff.github.io/epbc-tracker/r/2024-10068</link>
-      <guid isPermaLink="false">urn:epbc-tracker:change:2024/10068:2026-11-12:2</guid>
-      <pubDate>Thu, 12 Nov 2026 00:00:00 GMT</pubDate>
-      <description>2024/10068 - status: &quot;Under Assessment&quot; → &quot;Considering Final Decision&quot;; stage: &quot;Assessment&quot; → &quot;Approval&quot;</description>
     </item>
   </channel>
 </rss>

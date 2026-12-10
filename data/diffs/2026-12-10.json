@@ -1,0 +1,175 @@
+{
+  "runId": "2026-12-10",
+  "added": [
+    {
+      "referenceNumber": "2026/10720",
+      "proposalId": 10720,
+      "name": "North Pine Dam Improvement Project – Concrete Dam, Primary Spillway and Auxiliary Spillway Package",
+      "jurisdiction": "QLD",
+      "decision": null,
+      "determination": null,
+      "status": "Awaiting Delegate Decision",
+      "stage": "Referral Decision",
+      "referralType": "Referral (S68)",
+      "year": 2026,
+      "category": "Water Management and Use",
+      "portalUrl": "http://epbcnotices.environment.gov.au/referralslist",
+      "crmId": "956ff151-e8db-f111-84e8-6045bde5a88f"
+    },
+    {
+      "referenceNumber": "2026/10775",
+      "proposalId": 10775,
+      "name": "Lot 912 Midland Road, Bushmead Residential Development",
+      "jurisdiction": "WA",
+      "decision": null,
+      "determination": null,
+      "status": "Referral Decision - Open for Public Comment",
+      "stage": "Referral Decision",
+      "referralType": "Referral (S68)",
+      "year": 2026,
+      "category": "Residential Development",
+      "portalUrl": "http://epbcnotices.environment.gov.au/referralslist",
+      "crmId": "747c8649-06ea-f111-84e7-7ced8da11879"
+    },
+    {
+      "referenceNumber": "2026/10778",
+      "proposalId": 10778,
+      "name": "Walford Creek Project",
+      "jurisdiction": "QLD",
+      "decision": null,
+      "determination": null,
+      "status": "Referral Decision - Open for Public Comment",
+      "stage": "Referral Decision",
+      "referralType": "Referral (S68)",
+      "year": 2026,
+      "category": "Mining",
+      "portalUrl": "http://epbcnotices.environment.gov.au/referralslist",
+      "crmId": "d03f6648-1cea-f111-84e7-7c1e526310db"
+    },
+    {
+      "referenceNumber": "2026/10785",
+      "proposalId": 10785,
+      "name": "Black Hill Industrial Development (Stage 1)",
+      "jurisdiction": "NSW",
+      "decision": null,
+      "determination": null,
+      "status": "Referral Decision - Open for Public Comment",
+      "stage": "Referral Decision",
+      "referralType": "Referral (S68)",
+      "year": 2026,
+      "category": "Commercial Development",
+      "portalUrl": "http://epbcnotices.environment.gov.au/referralslist",
+      "crmId": "0e3a9570-58ec-f111-84e7-70a8a554ef66"
+    },
+    {
+      "referenceNumber": "2026/10786",
+      "proposalId": 10786,
+      "name": "North Johnstone River Bridge Replacement",
+      "jurisdiction": "QLD",
+      "decision": null,
+      "determination": null,
+      "status": "Referral Decision - Open for Public Comment",
+      "stage": "Referral Decision",
+      "referralType": "Referral (S68)",
+      "year": 2026,
+      "category": "Transport - Land",
+      "portalUrl": "http://epbcnotices.environment.gov.au/referralslist",
+      "crmId": "182c196e-5eec-f111-84e7-7c1e5262cfda"
+    },
+    {
+      "referenceNumber": "2026/10795",
+      "proposalId": 10795,
+      "name": "Mara Team Testing_Variation to conditons flows",
+      "jurisdiction": "NSW",
+      "decision": null,
+      "determination": null,
+      "status": "Cancelled",
+      "stage": "Post-Approval",
+      "referralType": "Referral (S68)",
+      "year": 2026,
+      "category": "Commonwealth",
+      "portalUrl": "http://epbcnotices.environment.gov.au/referralslist",
+      "crmId": "e3f224b5-7eef-f111-84e9-7c1e528a6e56"
+    },
+    {
+      "referenceNumber": "2026/10796",
+      "proposalId": 10796,
+      "name": "Mara Team Testing NCA PM 1",
+      "jurisdiction": "NSW",
+      "decision": null,
+      "determination": null,
+      "status": "Cancelled",
+      "stage": "Referral Decision",
+      "referralType": "Referral (S68)",
+      "year": 2026,
+      "category": "Commonwealth",
+      "portalUrl": "http://epbcnotices.environment.gov.au/referralslist",
+      "crmId": "275eca91-80ef-f111-84e7-7c1e526310db"
+    },
+    {
+      "referenceNumber": "2026/10797",
+      "proposalId": 10797,
+      "name": "Mara Team Testing NCA PM 2",
+      "jurisdiction": "CM",
+      "decision": null,
+      "determination": null,
+      "status": "Cancelled",
+      "stage": "Approval",
+      "referralType": "Referral (S68)",
+      "year": 2026,
+      "category": "Commonwealth",
+      "portalUrl": "http://epbcnotices.environment.gov.au/referralslist",
+      "crmId": "64082c86-87ef-f111-84e7-00224810ab5c"
+    }
+  ],
+  "changed": [
+    {
+      "referenceNumber": "2017/8096",
+      "from": {
+        "status": "S132 - Awaiting Information",
+        "stage": "Approval"
+      },
+      "to": {
+        "status": "Approval Decision made",
+        "stage": "Post-Approval"
+      }
+    },
+    {
+      "referenceNumber": "2020/8782",
+      "from": {
+        "status": "Final Preliminary Documentation Published",
+        "stage": "Approval"
+      },
+      "to": {
+        "status": "Approval Decision made",
+        "stage": "Post-Approval"
+      }
+    },
+    {
+      "referenceNumber": "2026/10665",
+      "from": {
+        "name": "Metropolitan Continuation Project"
+      },
+      "to": {
+        "name": "Metropolitan Coal mine continuation project"
+      }
+    },
+    {
+      "referenceNumber": "2026/10680",
+      "from": {
+        "name": "Residential Development Project"
+      },
+      "to": {
+        "name": "Elimbah Residential Development Project"
+      }
+    }
+  ],
+  "removed": [],
+  "stats": {
+    "totalCurrent": 8100,
+    "totalPrevious": 8092,
+    "addedCount": 8,
+    "changedCount": 4,
+    "removedCount": 0
+  }
+}
