@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T10:01:11.866Z",
+  "generatedAt": "2026-12-17T23:22:56.493Z",
   "source": "epbc-public-portal",
   "count": 8403,
   "records": {
@@ -60,7 +60,7 @@
       "location": "1058 Wine Country Drive, Lovedale (1/-/DP1302850)",
       "projectTitle": "Lovedale Farm – Master Planned Residential Golf Resort",
       "validDate": "2026-05-25",
-      "statusReason": "Considering Final Decision",
+      "statusReason": "Final Preliminary Documentation Published",
       "projectStatus": null
     },
     "2026/10505": {
@@ -480,7 +480,7 @@
       "location": "1265 Fernbank-Glenaladale Road, Fernbank VIC 3864 Australia",
       "projectTitle": "Fingerboards Critical Minerals Project",
       "validDate": "2026-03-25",
-      "statusReason": "Assessment Commenced",
+      "statusReason": "Under Assessment",
       "projectStatus": null
     },
     "2026/10466": {
@@ -81670,7 +81670,7 @@
       "location": "Lot 511 SP327449 and Lot 512 SP327448, Pormpuraaw.",
       "projectTitle": "Pormpuraaw residential subdivision",
       "validDate": "2026-06-12",
-      "statusReason": "Considering Final Decision",
+      "statusReason": "Approval Decision made",
       "projectStatus": null
     },
     "2026/10543": {
@@ -82440,7 +82440,7 @@
       "location": "Crown Land (Lot 3961 on Plan 173507) located north-east of the intersection of Wongonderrah Road and Munbinea Road, Nambung.",
       "projectTitle": "Atlas North Mineral Sands Project (Atlas North)",
       "validDate": "2026-09-17",
-      "statusReason": "Awaiting Delegate Decision",
+      "statusReason": "Under Assessment",
       "projectStatus": null
     },
     "2026/10634": {
@@ -82560,7 +82560,7 @@
       "location": "East Park Lands Precinct and roads (Park 13 - 16) of the Adelaide Park Lands",
       "projectTitle": "Adelaide Circuit Redevelopment (ACR) Project",
       "validDate": "2026-09-18",
-      "statusReason": "Referral Decision Made",
+      "statusReason": "Approval Decision made",
       "projectStatus": null
     },
     "2026/10635": {
@@ -83000,7 +83000,7 @@
       "location": "Approximately 3 km south of Darkan and 40 km east of Collie within the Shire of West Arthur",
       "projectTitle": "West Arthur Wind Farm",
       "validDate": "2026-11-12",
-      "statusReason": "Awaiting Delegate Decision",
+      "statusReason": "Referral Decision Made",
       "projectStatus": null
     },
     "2026/10692": {
@@ -83070,7 +83070,7 @@
       "location": "Vores Road, Whiteside, Queensland 4503",
       "projectTitle": "North Pine Dam Improvement Project – Concrete Dam, Primary Spillway and Auxiliary Spillway Package",
       "validDate": "2026-11-20",
-      "statusReason": "Awaiting Delegate Decision",
+      "statusReason": "Awaiting additional information",
       "projectStatus": null
     },
     "2026/10718": {
@@ -83080,7 +83080,7 @@
       "location": "Bruce Highway, Damper Creek QLD 4816",
       "projectTitle": "Damper Creek to Nicolson Road, Upgrade Bridges and Wide Centre Line Treatment",
       "validDate": "2026-11-19",
-      "statusReason": "Awaiting Delegate Decision",
+      "statusReason": "Assessment Commenced",
       "projectStatus": null
     },
     "2026/10679": {
@@ -83090,7 +83090,7 @@
       "location": "City of Greater Bendigo including Bendigo, Huntly-Goornong, Longlea, Mandurang South, Sedgwick, Marong, Lockwood and Ravenswood.",
       "projectTitle": "Coliban Rural Water Efficiency Project",
       "validDate": "2026-11-16",
-      "statusReason": "Awaiting Delegate Decision",
+      "statusReason": "Assessment Approach Determined",
       "projectStatus": null
     },
     "2026/10700": {
@@ -83100,7 +83100,7 @@
       "location": "30 Bellhaven Lane and 500 Bosnjaks Road, Glenarbon, Queensland 4385",
       "projectTitle": "Glenarbon Solar Power Station",
       "validDate": "2026-11-16",
-      "statusReason": "Awaiting Delegate Decision",
+      "statusReason": "Assessment Approach Determined",
       "projectStatus": null
     },
     "2026/10760": {
@@ -83110,7 +83110,7 @@
       "location": "Regatta Place, Parkes, ACT",
       "projectTitle": "Canberra Aquatic Centre",
       "validDate": "2026-11-27",
-      "statusReason": "Referral Decision - Open for Public Comment",
+      "statusReason": "Awaiting Delegate Decision",
       "projectStatus": null
     },
     "2026/10708": {
@@ -83120,7 +83120,7 @@
       "location": "Commissioners Gully, Gympie QLD 4570 within Lot 598 on Plan MCH4059 and Lot 439 on Plan MCH4831.",
       "projectTitle": "Commissioners Gully Flying-fox Roost Relocation",
       "validDate": "2026-11-27",
-      "statusReason": "Referral Decision - Open for Public Comment",
+      "statusReason": "Awaiting Delegate Decision",
       "projectStatus": null
     },
     "2026/10687": {
@@ -83130,7 +83130,7 @@
       "location": "The townsites of Gnarabup and Margaret River, in the Shire of Augusta Margaret River.",
       "projectTitle": "Gnarabup to Margaret River Wastewater Pipeline",
       "validDate": "2026-11-27",
-      "statusReason": "Referral Decision - Open for Public Comment",
+      "statusReason": "Awaiting Delegate Decision",
       "projectStatus": null
     },
     "2026/10699": {
@@ -83140,7 +83140,7 @@
       "location": "Rocky Point Rd, Eraring NSW 2264",
       "projectTitle": "Eraring Site Decommissioning Project",
       "validDate": "2026-11-27",
-      "statusReason": "Referral Decision - Open for Public Comment",
+      "statusReason": "Awaiting Delegate Decision",
       "projectStatus": null
     },
     "2026/10722": {
@@ -83150,7 +83150,7 @@
       "location": "44 Old Echuca Road, Kerang, Victoria",
       "projectTitle": "Development of adjoining Battery Energy Storage System to existing Kerang Solar Plant",
       "validDate": "2026-11-27",
-      "statusReason": "Referral Decision - Open for Public Comment",
+      "statusReason": "Awaiting Delegate Decision",
       "projectStatus": null
     },
     "2026/10712": {
@@ -83160,7 +83160,7 @@
       "location": "Willalooka Rd, Willalooka",
       "projectTitle": "Black Range Wind Farm",
       "validDate": "2026-11-27",
-      "statusReason": "Referral Decision - Open for Public Comment",
+      "statusReason": "Awaiting Delegate Decision",
       "projectStatus": null
     },
     "2026/10710": {
@@ -83170,7 +83170,7 @@
       "location": "Four Lots in Mariginiup and Nine Lots in Jandabup, WA (Att. M)",
       "projectTitle": "Rousset Road, Lakeview Street and Franklin Road Residential Development, Mariginiup/Jandabup.",
       "validDate": "2026-11-27",
-      "statusReason": "Referral Decision - Open for Public Comment",
+      "statusReason": "Awaiting Delegate Decision",
       "projectStatus": null
     },
     "2026/10756": {
@@ -83180,7 +83180,7 @@
       "location": "164 & 172 Hoare Street and part 10–30 Pease Street, Manoora, Queensland 4870",
       "projectTitle": "EPBC ACT – DUE DILIGENCE ASSESSMENT   CAIRNS VILLA AND LEISURE PARK Lot 20SP262379.",
       "validDate": "2026-11-27",
-      "statusReason": "Referral Decision - Open for Public Comment",
+      "statusReason": "Awaiting Delegate Decision",
       "projectStatus": null
     },
     "2026/10723": {
@@ -83190,7 +83190,7 @@
       "location": "Great Northern Highway, East Pilbara region of Western Australia",
       "projectTitle": "The Kariyarra Water Scheme",
       "validDate": "2026-11-27",
-      "statusReason": "Referral Decision - Open for Public Comment",
+      "statusReason": "Awaiting Delegate Decision",
       "projectStatus": null
     },
     "2026/10739": {
@@ -83340,7 +83340,7 @@
       "location": "639 Bellmere Rd, Waraba, Queensland, 4513",
       "projectTitle": "Springacre Developments residential development",
       "validDate": "2026-11-25",
-      "statusReason": "Awaiting Delegate Decision",
+      "statusReason": "Resubmitted",
       "projectStatus": null
     },
     "2026/10736": {
@@ -83390,7 +83390,7 @@
       "location": "Lot 9009 Stevenson Boulevard, Parmelia (Parcel: DP 430017 9009) Western Australia",
       "projectTitle": "Lot 9006 Stevenson Boulevard Residential Development",
       "validDate": "2026-11-25",
-      "statusReason": "Referral Decision - Open for Public Comment",
+      "statusReason": "Awaiting Delegate Decision",
       "projectStatus": null
     },
     "2026/10715": {
@@ -83550,7 +83550,7 @@
       "location": "Eagle Downs Mine, Peak Downs Mine Road, Winchester, Queensland, 4721",
       "projectTitle": "Eagle Downs Mine Gas Power Station",
       "validDate": "2026-11-30",
-      "statusReason": "Referral Decision - Open for Public Comment",
+      "statusReason": "Awaiting Delegate Decision",
       "projectStatus": null
     },
     "2026/10753": {
@@ -83560,7 +83560,7 @@
       "location": "Approximately 20 km south-east of Merredin township, 260 km east of Perth",
       "projectTitle": "Tandegin Wind Farm",
       "validDate": "2026-11-30",
-      "statusReason": "Referral Decision - Open for Public Comment",
+      "statusReason": "Awaiting Delegate Decision",
       "projectStatus": null
     },
     "2026/10734": {
@@ -83570,7 +83570,7 @@
       "location": "Start - Lot 2 RP613051; End - Lot 16 CL40367.",
       "projectTitle": "Bouldercombe to Gladstone West Reinforcement Project",
       "validDate": "2026-11-30",
-      "statusReason": "Referral Decision - Open for Public Comment",
+      "statusReason": "Awaiting Delegate Decision",
       "projectStatus": null
     },
     "2026/10752": {
@@ -83578,9 +83578,9 @@
       "incidentId": "dcc131a7-fee6-f111-84e9-002248945673",
       "proponent": "Vena Energy Services (Australia) Pty Ltd",
       "location": "362 Leggetts Drive, Richmond Vale, NSW 2323 (Lot 4 DP 716009)",
-      "projectTitle": "Richmond Vale Battery Energy Storage System (BESS)",
+      "projectTitle": "Richmond Vale Battery Energy Storage System BESS",
       "validDate": "2026-11-30",
-      "statusReason": "Referral Decision - Open for Public Comment",
+      "statusReason": "Resubmitted",
       "projectStatus": null
     },
     "2026/10763": {
@@ -83590,7 +83590,7 @@
       "location": "3221 Pacific Highway (Lot 41 DP1037411) and 35 Six Mile Road, Kings Hill (Lot 4821 DP852073)",
       "projectTitle": "Kings Hill Development",
       "validDate": "2026-11-30",
-      "statusReason": "Referral Decision - Open for Public Comment",
+      "statusReason": "Awaiting Delegate Decision",
       "projectStatus": null
     },
     "2026/10764": {
@@ -83600,7 +83600,7 @@
       "location": "87 Brouff Rd and 30 Clive Street Fernvale QLD 4306.",
       "projectTitle": "Residential Development",
       "validDate": "2026-11-30",
-      "statusReason": "Referral Decision - Open for Public Comment",
+      "statusReason": "Awaiting Delegate Decision",
       "projectStatus": null
     },
     "2026/10711": {
@@ -83610,7 +83610,7 @@
       "location": "Lot 475 Mount Alma Road, East End QLD 4695",
       "projectTitle": "East End BESS",
       "validDate": "2026-11-30",
-      "statusReason": "Referral Decision - Open for Public Comment",
+      "statusReason": "Awaiting Delegate Decision",
       "projectStatus": null
     },
     "2026/10754": {
@@ -83620,7 +83620,7 @@
       "location": "144-196 Binnies Road, Ripley, Queensland 4306.",
       "projectTitle": "Residential Development",
       "validDate": "2026-11-30",
-      "statusReason": "Referral Decision - Open for Public Comment",
+      "statusReason": "Awaiting Delegate Decision",
       "projectStatus": null
     },
     "2026/10768": {
@@ -83630,7 +83630,7 @@
       "location": "Mount Talbot Road, Forsayth, Queensland 4872",
       "projectTitle": "Sugarbag Hill Ultra High Purity Quartz Sand and MGSI Project",
       "validDate": "2026-11-30",
-      "statusReason": "Referral Decision - Open for Public Comment",
+      "statusReason": "Awaiting Delegate Decision",
       "projectStatus": null
     },
     "2026/10770": {
@@ -83640,7 +83640,7 @@
       "location": "See section 2.2.5 for the list of mining leases where the Proposal is located.  Pilgangoora Operation, via Great Northern Highway.",
       "projectTitle": "Pilgangoora Life of Mine Extension",
       "validDate": "2026-11-30",
-      "statusReason": "Referral Decision - Open for Public Comment",
+      "statusReason": "Awaiting Delegate Decision",
       "projectStatus": null
     },
     "2026/10689": {
@@ -83650,7 +83650,7 @@
       "location": "Lismore-Scarsdale Road",
       "projectTitle": "Golden Plains Wind Farm Stage 3 and Transmission Line",
       "validDate": "2026-11-30",
-      "statusReason": "Referral Decision - Open for Public Comment",
+      "statusReason": "Awaiting Delegate Decision",
       "projectStatus": null
     },
     "2026/10688": {
@@ -83660,7 +83660,7 @@
       "location": "Dufficys Lane, Kinvara NSW 2478",
       "projectTitle": "Residential and commercial subdivision at Cumbalum Urban Release Area Precinct B (CURA B) – Stage 1",
       "validDate": "2026-11-30",
-      "statusReason": "Referral Decision - Open for Public Comment",
+      "statusReason": "Awaiting Delegate Decision",
       "projectStatus": null
     },
     "2026/10729": {
@@ -83670,7 +83670,7 @@
       "location": "School Road, Logan Reserve, Queensland",
       "projectTitle": "Logan Reserve Road Deviation",
       "validDate": "2026-11-30",
-      "statusReason": "Referral Decision - Open for Public Comment",
+      "statusReason": "Awaiting Delegate Decision",
       "projectStatus": null
     },
     "2026/10755": {
@@ -83680,7 +83680,7 @@
       "location": "Commonwealth marine waters and Tasmanian coastal waters, Bass Strait, offshore from George Town, northern Tasmania.",
       "projectTitle": "Bernacchi-1 Submarine Cable Installation",
       "validDate": "2026-11-30",
-      "statusReason": "Referral Decision - Open for Public Comment",
+      "statusReason": "Awaiting Delegate Decision",
       "projectStatus": null
     },
     "2026/10719": {
@@ -83690,7 +83690,7 @@
       "location": "Olympic Dam Mine SML (CT Volume 5140 Folio 575) & within Exploration Licence 5941",
       "projectTitle": "Mine and Concentrator Growth Project (MCG Project)",
       "validDate": "2026-11-30",
-      "statusReason": "Referral Decision - Open for Public Comment",
+      "statusReason": "Awaiting Delegate Decision",
       "projectStatus": null
     },
     "2026/10698": {
@@ -83700,7 +83700,7 @@
       "location": "The nearest intersection to the proposed action is Minninup Rd and Tatton Place, Stratham WA 6237 (see Att. A, Figure 1)",
       "projectTitle": "Mangles Road Shared Path",
       "validDate": "2026-11-30",
-      "statusReason": "Referral Decision - Open for Public Comment",
+      "statusReason": "Awaiting Delegate Decision",
       "projectStatus": null
     },
     "2026/10750": {
@@ -83710,7 +83710,7 @@
       "location": "Multiple - 264 East Inneston Road Koumala Qld",
       "projectTitle": "Yukan Train Support Facility",
       "validDate": "2026-11-30",
-      "statusReason": "Referral Decision - Open for Public Comment",
+      "statusReason": "Awaiting Delegate Decision",
       "projectStatus": null
     },
     "2026/10728": {
@@ -83720,7 +83720,7 @@
       "location": "The project site is located within parts of the following properties: •\t“West Brook Baldersleigh 2365” - 513 Westbrook Road, Brushy Creek 2365 NSW •\t4",
       "projectTitle": "Brushy Creek Solar Farm and Battery Energy Storage System BESS",
       "validDate": "2026-11-30",
-      "statusReason": "Referral Decision - Open for Public Comment",
+      "statusReason": "Awaiting Delegate Decision",
       "projectStatus": null
     },
     "2026/10765": {
@@ -83730,7 +83730,7 @@
       "location": "South Walker Creek Mine, Peak Downs Highway, Strathfield QLD 4742",
       "projectTitle": "South Walker Creek Kemmis Pit Extension Project",
       "validDate": "2026-11-30",
-      "statusReason": "Referral Decision - Open for Public Comment",
+      "statusReason": "Awaiting Delegate Decision",
       "projectStatus": null
     },
     "2026/10647": {
@@ -83740,7 +83740,7 @@
       "location": "77R Wellington Road, Dubbo, NSW 2830",
       "projectTitle": "Hampton Park Solar Farm",
       "validDate": "2026-11-30",
-      "statusReason": "Referral Decision - Open for Public Comment",
+      "statusReason": "Awaiting Delegate Decision",
       "projectStatus": null
     },
     "2026/10783": {
@@ -83760,7 +83760,7 @@
       "location": "Koolan Island Iron Ore Mine and Port Facility, Koolan Island WA 6733",
       "projectTitle": "Koolan Island Iron Ore Mine and Logistics Hub",
       "validDate": "2026-11-29",
-      "statusReason": "Referral Decision - Open for Public Comment",
+      "statusReason": "Awaiting Delegate Decision",
       "projectStatus": null
     },
     "2026/10769": {
@@ -83770,7 +83770,7 @@
       "location": "The address is 2-18 Rose Creek Road, Elimbah. Other properties affected include 873 Beerburrum Road, Berrburrum Road, Bartholomew Road, Elimbah Sports",
       "projectTitle": "Elimbah North - land clearing for new road and bridge infrastructure (supporting residential development).",
       "validDate": "2026-11-29",
-      "statusReason": "Referral Decision - Open for Public Comment",
+      "statusReason": "Awaiting Delegate Decision",
       "projectStatus": null
     },
     "2026/10703": {
@@ -83790,7 +83790,7 @@
       "location": "Lots 55, 56, 294 and 772 Kerosene Lane and Lot 295 Baldivis Road, Baldivis within the City of Rockingham, Western Australia",
       "projectTitle": "Stage 2 Residential Development, Kerosene Lane and Baldivis Road",
       "validDate": "2026-11-29",
-      "statusReason": "Referral Decision - Open for Public Comment",
+      "statusReason": "Awaiting Delegate Decision",
       "projectStatus": null
     },
     "2026/10726": {
@@ -83800,7 +83800,7 @@
       "location": "1196 Ellesmere Road, Alice Creek QLD 4610 (Lot 6 on FY691)",
       "projectTitle": "X-ELIO South Burnett Battery Energy Storage System Transmission Line Project",
       "validDate": "2026-11-29",
-      "statusReason": "Referral Decision - Open for Public Comment",
+      "statusReason": "Awaiting Delegate Decision",
       "projectStatus": null
     },
     "2026/10745": {
@@ -83810,7 +83810,7 @@
       "location": "Minyari Dome Gold Copper Project, Paterson Province, Pilbara Region, Great Sandy Desert Access via Punmu Rd, off Telfer Rd, Shire of East Pilbara",
       "projectTitle": "Minyari Dome Gold Copper Project",
       "validDate": "2026-11-29",
-      "statusReason": "Referral Decision - Open for Public Comment",
+      "statusReason": "Awaiting Delegate Decision",
       "projectStatus": null
     },
     "2026/10782": {
@@ -83830,7 +83830,7 @@
       "location": "Mining Leases M70/139 and M70/1414, and Miscellaneous L70/206",
       "projectTitle": "Muchea Silica Sand Mining Project",
       "validDate": "2026-11-29",
-      "statusReason": "Referral Decision - Open for Public Comment",
+      "statusReason": "Awaiting Delegate Decision",
       "projectStatus": null
     },
     "2026/10785": {
@@ -83880,7 +83880,7 @@
       "location": "522 Bowmans Creek Road, Bowmans Creek NSW 2330",
       "projectTitle": "Bowmans Creek Wind Farm - Modification 1",
       "validDate": "2026-11-29",
-      "statusReason": "Referral Decision - Open for Public Comment",
+      "statusReason": "Awaiting Delegate Decision",
       "projectStatus": null
     },
     "2026/10778": {
@@ -83900,7 +83900,7 @@
       "location": "Various lots, across Three Springs",
       "projectTitle": "Kadathinni Wind Farm",
       "validDate": "2026-11-29",
-      "statusReason": "Referral Decision - Open for Public Comment",
+      "statusReason": "Awaiting Delegate Decision",
       "projectStatus": null
     },
     "2026/10777": {
@@ -83910,7 +83910,7 @@
       "location": "The proposed action is located within the Peg Leg Creek catchment, near Tinonee, approximately 2.3 km south-west of Tinonee and 12 km south-west of Ta",
       "projectTitle": "Giwarik Off-River Water Storage Scheme",
       "validDate": "2026-11-29",
-      "statusReason": "Referral Decision - Open for Public Comment",
+      "statusReason": "Awaiting Delegate Decision",
       "projectStatus": null
     },
     "2026/10781": {
@@ -83920,7 +83920,7 @@
       "location": "14981 Stuart Highway, BIRDUM, NT 0852 (KP1) The proposed activity intersects 28 NT Portion numbers, a complete list is provided at Att. 7.",
       "projectTitle": "North to East Australia Pipeline (Stage 1) - NT Pipeline Section",
       "validDate": "2026-11-29",
-      "statusReason": "Referral Decision - Open for Public Comment",
+      "statusReason": "Awaiting Delegate Decision",
       "projectStatus": null
     },
     "2026/10790": {
@@ -83940,7 +83940,7 @@
       "location": "180, 212, 250 and 290 Boundary Road, Oxley QLD 4075.",
       "projectTitle": "Oxley Golf Course Redevelopment",
       "validDate": "2026-11-29",
-      "statusReason": "Referral Decision - Open for Public Comment",
+      "statusReason": "Awaiting Delegate Decision",
       "projectStatus": null
     },
     "2026/10780": {
@@ -83950,7 +83950,7 @@
       "location": "Wooltana PL No. 2293 and Arkaroola PL No. 2240, Northern Flinders Ranges, South Australia",
       "projectTitle": "Four Mile North Wellfield Extension",
       "validDate": "2026-11-29",
-      "statusReason": "Referral Decision - Open for Public Comment",
+      "statusReason": "Awaiting Delegate Decision",
       "projectStatus": null
     },
     "2026/10761": {
@@ -83970,7 +83970,7 @@
       "location": "Eastern Rd, Yallourn VIC 3825",
       "projectTitle": "Yallourn Mine Pit Lake Project",
       "validDate": "2026-11-29",
-      "statusReason": "Referral Decision - Open for Public Comment",
+      "statusReason": "Awaiting Delegate Decision",
       "projectStatus": null
     },
     "2026/10772": {
@@ -83980,7 +83980,7 @@
       "location": "Tasman Highway (A0113), Bresnehans Road, Pontypool to Mayfield Jetty Road, Rocky Hills TAS 7190",
       "projectTitle": "Great Eastern Drive Tasman Highway Upgrade - Lisdillon",
       "validDate": "2026-11-29",
-      "statusReason": "Referral Decision - Open for Public Comment",
+      "statusReason": "Awaiting Delegate Decision",
       "projectStatus": null
     },
     "2026/10775": {
@@ -84000,7 +84000,7 @@
       "location": "Lot 6 on Plan 71498 Commonage Road, Quindalup",
       "projectTitle": "Prime Dunsborough Phase Two Residential Development",
       "validDate": "2026-11-27",
-      "statusReason": "Referral Decision - Open for Public Comment",
+      "statusReason": "Awaiting Delegate Decision",
       "projectStatus": null
     },
     "2026/10716": {
@@ -84010,7 +84010,7 @@
       "location": "31468 Fitzroy Developmental Road, Mackenzie River QLD 4705",
       "projectTitle": "Mackenzie River Solar Farm, Battery Energy Storage System (BESS) and associated transmission line, QLD",
       "validDate": "2026-11-27",
-      "statusReason": "Referral Decision - Open for Public Comment",
+      "statusReason": "Awaiting Delegate Decision",
       "projectStatus": null
     },
     "2026/10762": {
@@ -84020,7 +84020,7 @@
       "location": "Cleve, South Australia, 5640 (refer Att A – Figures, Figure 1).",
       "projectTitle": "Cleve Wind Farm",
       "validDate": "2026-11-27",
-      "statusReason": "Referral Decision - Open for Public Comment",
+      "statusReason": "Awaiting Delegate Decision",
       "projectStatus": null
     },
     "2026/10759": {
