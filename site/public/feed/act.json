@@ -7,6 +7,19 @@
   "language": "en-AU",
   "items": [
     {
+      "id": "urn:epbc-tracker:added:2026/10760:2026-12-17",
+      "url": "https://pubdiff.github.io/epbc-tracker/r/2026-10760",
+      "title": "New referral: Canberra Aquatic Centre",
+      "content_text": "Reference 2026/10760 - Jurisdiction: ACT - Category: Tourism and Recreation - Type: Referral (S68) - Status: Awaiting Delegate Decision",
+      "content_html": "<p>Reference 2026/10760 - Jurisdiction: ACT - Category: Tourism and Recreation - Type: Referral (S68) - Status: Awaiting Delegate Decision</p>",
+      "date_published": "2026-12-17T00:00:00Z",
+      "tags": [
+        "added",
+        "ACT",
+        "Tourism and Recreation"
+      ]
+    },
+    {
       "id": "urn:epbc-tracker:added:2026/10628:2026-11-12",
       "url": "https://pubdiff.github.io/epbc-tracker/r/2026-10628",
       "title": "New referral: Gungahlin Homestead Estate",

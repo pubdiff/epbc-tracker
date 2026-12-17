@@ -7,6 +7,19 @@
   "language": "en-AU",
   "items": [
     {
+      "id": "urn:epbc-tracker:added:2026/10723:2026-12-17",
+      "url": "https://pubdiff.github.io/epbc-tracker/r/2026-10723",
+      "title": "New referral: The Kariyarra Water Scheme",
+      "content_text": "Reference 2026/10723 - Jurisdiction: WA - Category: Water Management and Use - Type: Referral (S68) - Status: Awaiting Delegate Decision",
+      "content_html": "<p>Reference 2026/10723 - Jurisdiction: WA - Category: Water Management and Use - Type: Referral (S68) - Status: Awaiting Delegate Decision</p>",
+      "date_published": "2026-12-17T00:00:00Z",
+      "tags": [
+        "added",
+        "WA",
+        "Water Management and Use"
+      ]
+    },
+    {
       "id": "urn:epbc-tracker:added:2026/10720:2026-12-10",
       "url": "https://pubdiff.github.io/epbc-tracker/r/2026-10720",
       "title": "New referral: North Pine Dam Improvement Project – Concrete Dam, Primary Spillway and Auxiliary Spillway Package",

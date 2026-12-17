@@ -6,8 +6,43 @@
     <atom:link href="https://pubdiff.github.io/epbc-tracker/feed/nsw.xml" rel="self" type="application/rss+xml" />
     <description>EPBC Act referral changes where the primary jurisdiction is NSW.</description>
     <language>en-au</language>
-    <lastBuildDate>Thu, 10 Dec 2026 08:46:20 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 01:21:30 GMT</lastBuildDate>
     <copyright>EPBC referrals data © Commonwealth of Australia (DCCEEW). Feed CC-BY-4.0 pubdiff.</copyright>
+    <item>
+      <title>New referral: Liddell South Precinct Enabling Works</title>
+      <link>https://pubdiff.github.io/epbc-tracker/r/2026-10714</link>
+      <guid isPermaLink="false">urn:epbc-tracker:added:2026/10714:2026-12-17</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Reference 2026/10714 - Jurisdiction: NSW - Category: Energy Generation and Supply (non-renewable) - Type: Referral (S68) - Status: Awaiting Delegate Decision</description>
+    </item>
+    <item>
+      <title>New referral: Livingstone Solar Farm and BESS</title>
+      <link>https://pubdiff.github.io/epbc-tracker/r/2026-10717</link>
+      <guid isPermaLink="false">urn:epbc-tracker:added:2026/10717:2026-12-17</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Reference 2026/10717 - Jurisdiction: NSW - Category: Energy Generation and Supply (renewable) - Type: Referral (S68) - Status: Awaiting Delegate Decision</description>
+    </item>
+    <item>
+      <title>New referral: Goonumbla Solar Farm - Addition of Battery Energy Storage System</title>
+      <link>https://pubdiff.github.io/epbc-tracker/r/2026-10721</link>
+      <guid isPermaLink="false">urn:epbc-tracker:added:2026/10721:2026-12-17</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Reference 2026/10721 - Jurisdiction: NSW - Category: Energy Generation and Supply (renewable) - Type: Referral (S68) - Status: Awaiting Delegate Decision</description>
+    </item>
+    <item>
+      <title>New referral: Moolarben Coal Complex – Stage 2 Optimisation Modification</title>
+      <link>https://pubdiff.github.io/epbc-tracker/r/2026-10733</link>
+      <guid isPermaLink="false">urn:epbc-tracker:added:2026/10733:2026-12-17</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Reference 2026/10733 - Jurisdiction: NSW - Category: Mining - Type: Referral (S68) - Status: Awaiting Delegate Decision</description>
+    </item>
+    <item>
+      <title>New referral: Kings Hill Development Precinct 6 and 7</title>
+      <link>https://pubdiff.github.io/epbc-tracker/r/2026-10747</link>
+      <guid isPermaLink="false">urn:epbc-tracker:added:2026/10747:2026-12-17</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Reference 2026/10747 - Jurisdiction: NSW - Category: Residential Development - Type: Referral (S68) - Status: Awaiting Delegate Decision</description>
+    </item>
     <item>
       <title>New referral: Black Hill Industrial Development (Stage 1)</title>
       <link>https://pubdiff.github.io/epbc-tracker/r/2026-10785</link>
@@ -98,34 +133,6 @@
       <guid isPermaLink="false">urn:epbc-tracker:added:2026/10635:2026-11-12</guid>
       <pubDate>Thu, 12 Nov 2026 00:00:00 GMT</pubDate>
       <description>Reference 2026/10635 - Jurisdiction: NSW - Category: Energy Generation and Supply (renewable) - Type: Referral (S68) - Status: Assessment Approach Determined</description>
-    </item>
-    <item>
-      <title>New referral: Balala Wind Farm</title>
-      <link>https://pubdiff.github.io/epbc-tracker/r/2026-10660</link>
-      <guid isPermaLink="false">urn:epbc-tracker:added:2026/10660:2026-11-12</guid>
-      <pubDate>Thu, 12 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Reference 2026/10660 - Jurisdiction: NSW - Category: Energy Generation and Supply (renewable) - Type: Referral (S68) - Status: Awaiting Assessment Approach Decision</description>
-    </item>
-    <item>
-      <title>New referral: Metropolitan Continuation Project</title>
-      <link>https://pubdiff.github.io/epbc-tracker/r/2026-10665</link>
-      <guid isPermaLink="false">urn:epbc-tracker:added:2026/10665:2026-11-12</guid>
-      <pubDate>Thu, 12 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Reference 2026/10665 - Jurisdiction: NSW - Category: Mining - Type: Referral (S68) - Status: Awaiting additional information</description>
-    </item>
-    <item>
-      <title>New referral: Kerrawary Power Station - Lateral Gas Pipeline</title>
-      <link>https://pubdiff.github.io/epbc-tracker/r/2026-10685</link>
-      <guid isPermaLink="false">urn:epbc-tracker:added:2026/10685:2026-11-12</guid>
-      <pubDate>Thu, 12 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Reference 2026/10685 - Jurisdiction: NSW - Category: Energy Generation and Supply (non-renewable) - Type: Referral (S68) - Status: Awaiting Delegate Decision</description>
-    </item>
-    <item>
-      <title>New referral: Kerrawarry Power Station</title>
-      <link>https://pubdiff.github.io/epbc-tracker/r/2026-10686</link>
-      <guid isPermaLink="false">urn:epbc-tracker:added:2026/10686:2026-11-12</guid>
-      <pubDate>Thu, 12 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Reference 2026/10686 - Jurisdiction: NSW - Category: Energy Generation and Supply (non-renewable) - Type: Referral (S68) - Status: Awaiting Delegate Decision</description>
     </item>
   </channel>
 </rss>

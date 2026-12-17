@@ -6,8 +6,15 @@
     <atom:link href="https://pubdiff.github.io/epbc-tracker/feed/commercial-development.xml" rel="self" type="application/rss+xml" />
     <description>EPBC Act referral changes in the Commercial Development category.</description>
     <language>en-au</language>
-    <lastBuildDate>Thu, 10 Dec 2026 08:46:20 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 01:21:30 GMT</lastBuildDate>
     <copyright>EPBC referrals data © Commonwealth of Australia (DCCEEW). Feed CC-BY-4.0 pubdiff.</copyright>
+    <item>
+      <title>New referral: EPBC ACT – DUE DILIGENCE ASSESSMENT   CAIRNS VILLA AND LEISURE PARK Lot 20SP262379.</title>
+      <link>https://pubdiff.github.io/epbc-tracker/r/2026-10756</link>
+      <guid isPermaLink="false">urn:epbc-tracker:added:2026/10756:2026-12-17</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Reference 2026/10756 - Jurisdiction: QLD - Category: Commercial Development - Type: Referral (S68) - Status: Awaiting Delegate Decision</description>
+    </item>
     <item>
       <title>New referral: Black Hill Industrial Development (Stage 1)</title>
       <link>https://pubdiff.github.io/epbc-tracker/r/2026-10785</link>
@@ -56,20 +63,6 @@
       <guid isPermaLink="false">urn:epbc-tracker:added:2026/10641:2026-11-12</guid>
       <pubDate>Thu, 12 Nov 2026 00:00:00 GMT</pubDate>
       <description>Reference 2026/10641 - Jurisdiction: VIC - Category: Commercial Development - Type: Referral (S68) - Status: Referral Decision - Open for Public Comment</description>
-    </item>
-    <item>
-      <title>New referral: Proposed commercial construction of a data centre</title>
-      <link>https://pubdiff.github.io/epbc-tracker/r/2026-10668</link>
-      <guid isPermaLink="false">urn:epbc-tracker:added:2026/10668:2026-11-12</guid>
-      <pubDate>Thu, 12 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Reference 2026/10668 - Jurisdiction: VIC - Category: Commercial Development - Type: Referral (S68) - Status: Awaiting Delegate Decision</description>
-    </item>
-    <item>
-      <title>New referral: Mara Team Testing - Hotfix 51.4</title>
-      <link>https://pubdiff.github.io/epbc-tracker/r/2026-10682</link>
-      <guid isPermaLink="false">urn:epbc-tracker:added:2026/10682:2026-11-12</guid>
-      <pubDate>Thu, 12 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Reference 2026/10682 - Jurisdiction: SA - Category: Commercial Development - Type: Referral (S68) - Status: Cancelled</description>
     </item>
   </channel>
 </rss>

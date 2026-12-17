@@ -7,6 +7,71 @@
   "language": "en-AU",
   "items": [
     {
+      "id": "urn:epbc-tracker:added:2026/10714:2026-12-17",
+      "url": "https://pubdiff.github.io/epbc-tracker/r/2026-10714",
+      "title": "New referral: Liddell South Precinct Enabling Works",
+      "content_text": "Reference 2026/10714 - Jurisdiction: NSW - Category: Energy Generation and Supply (non-renewable) - Type: Referral (S68) - Status: Awaiting Delegate Decision",
+      "content_html": "<p>Reference 2026/10714 - Jurisdiction: NSW - Category: Energy Generation and Supply (non-renewable) - Type: Referral (S68) - Status: Awaiting Delegate Decision</p>",
+      "date_published": "2026-12-17T00:00:00Z",
+      "tags": [
+        "added",
+        "NSW",
+        "Energy Generation and Supply (non-renewable)"
+      ]
+    },
+    {
+      "id": "urn:epbc-tracker:added:2026/10717:2026-12-17",
+      "url": "https://pubdiff.github.io/epbc-tracker/r/2026-10717",
+      "title": "New referral: Livingstone Solar Farm and BESS",
+      "content_text": "Reference 2026/10717 - Jurisdiction: NSW - Category: Energy Generation and Supply (renewable) - Type: Referral (S68) - Status: Awaiting Delegate Decision",
+      "content_html": "<p>Reference 2026/10717 - Jurisdiction: NSW - Category: Energy Generation and Supply (renewable) - Type: Referral (S68) - Status: Awaiting Delegate Decision</p>",
+      "date_published": "2026-12-17T00:00:00Z",
+      "tags": [
+        "added",
+        "NSW",
+        "Energy Generation and Supply (renewable)"
+      ]
+    },
+    {
+      "id": "urn:epbc-tracker:added:2026/10721:2026-12-17",
+      "url": "https://pubdiff.github.io/epbc-tracker/r/2026-10721",
+      "title": "New referral: Goonumbla Solar Farm - Addition of Battery Energy Storage System",
+      "content_text": "Reference 2026/10721 - Jurisdiction: NSW - Category: Energy Generation and Supply (renewable) - Type: Referral (S68) - Status: Awaiting Delegate Decision",
+      "content_html": "<p>Reference 2026/10721 - Jurisdiction: NSW - Category: Energy Generation and Supply (renewable) - Type: Referral (S68) - Status: Awaiting Delegate Decision</p>",
+      "date_published": "2026-12-17T00:00:00Z",
+      "tags": [
+        "added",
+        "NSW",
+        "Energy Generation and Supply (renewable)"
+      ]
+    },
+    {
+      "id": "urn:epbc-tracker:added:2026/10733:2026-12-17",
+      "url": "https://pubdiff.github.io/epbc-tracker/r/2026-10733",
+      "title": "New referral: Moolarben Coal Complex – Stage 2 Optimisation Modification",
+      "content_text": "Reference 2026/10733 - Jurisdiction: NSW - Category: Mining - Type: Referral (S68) - Status: Awaiting Delegate Decision",
+      "content_html": "<p>Reference 2026/10733 - Jurisdiction: NSW - Category: Mining - Type: Referral (S68) - Status: Awaiting Delegate Decision</p>",
+      "date_published": "2026-12-17T00:00:00Z",
+      "tags": [
+        "added",
+        "NSW",
+        "Mining"
+      ]
+    },
+    {
+      "id": "urn:epbc-tracker:added:2026/10747:2026-12-17",
+      "url": "https://pubdiff.github.io/epbc-tracker/r/2026-10747",
+      "title": "New referral: Kings Hill Development Precinct 6 and 7",
+      "content_text": "Reference 2026/10747 - Jurisdiction: NSW - Category: Residential Development - Type: Referral (S68) - Status: Awaiting Delegate Decision",
+      "content_html": "<p>Reference 2026/10747 - Jurisdiction: NSW - Category: Residential Development - Type: Referral (S68) - Status: Awaiting Delegate Decision</p>",
+      "date_published": "2026-12-17T00:00:00Z",
+      "tags": [
+        "added",
+        "NSW",
+        "Residential Development"
+      ]
+    },
+    {
       "id": "urn:epbc-tracker:added:2026/10785:2026-12-10",
       "url": "https://pubdiff.github.io/epbc-tracker/r/2026-10785",
       "title": "New referral: Black Hill Industrial Development (Stage 1)",
@@ -173,58 +238,6 @@
         "added",
         "NSW",
         "Energy Generation and Supply (renewable)"
-      ]
-    },
-    {
-      "id": "urn:epbc-tracker:added:2026/10660:2026-11-12",
-      "url": "https://pubdiff.github.io/epbc-tracker/r/2026-10660",
-      "title": "New referral: Balala Wind Farm",
-      "content_text": "Reference 2026/10660 - Jurisdiction: NSW - Category: Energy Generation and Supply (renewable) - Type: Referral (S68) - Status: Awaiting Assessment Approach Decision",
-      "content_html": "<p>Reference 2026/10660 - Jurisdiction: NSW - Category: Energy Generation and Supply (renewable) - Type: Referral (S68) - Status: Awaiting Assessment Approach Decision</p>",
-      "date_published": "2026-11-12T00:00:00Z",
-      "tags": [
-        "added",
-        "NSW",
-        "Energy Generation and Supply (renewable)"
-      ]
-    },
-    {
-      "id": "urn:epbc-tracker:added:2026/10665:2026-11-12",
-      "url": "https://pubdiff.github.io/epbc-tracker/r/2026-10665",
-      "title": "New referral: Metropolitan Continuation Project",
-      "content_text": "Reference 2026/10665 - Jurisdiction: NSW - Category: Mining - Type: Referral (S68) - Status: Awaiting additional information",
-      "content_html": "<p>Reference 2026/10665 - Jurisdiction: NSW - Category: Mining - Type: Referral (S68) - Status: Awaiting additional information</p>",
-      "date_published": "2026-11-12T00:00:00Z",
-      "tags": [
-        "added",
-        "NSW",
-        "Mining"
-      ]
-    },
-    {
-      "id": "urn:epbc-tracker:added:2026/10685:2026-11-12",
-      "url": "https://pubdiff.github.io/epbc-tracker/r/2026-10685",
-      "title": "New referral: Kerrawary Power Station - Lateral Gas Pipeline",
-      "content_text": "Reference 2026/10685 - Jurisdiction: NSW - Category: Energy Generation and Supply (non-renewable) - Type: Referral (S68) - Status: Awaiting Delegate Decision",
-      "content_html": "<p>Reference 2026/10685 - Jurisdiction: NSW - Category: Energy Generation and Supply (non-renewable) - Type: Referral (S68) - Status: Awaiting Delegate Decision</p>",
-      "date_published": "2026-11-12T00:00:00Z",
-      "tags": [
-        "added",
-        "NSW",
-        "Energy Generation and Supply (non-renewable)"
-      ]
-    },
-    {
-      "id": "urn:epbc-tracker:added:2026/10686:2026-11-12",
-      "url": "https://pubdiff.github.io/epbc-tracker/r/2026-10686",
-      "title": "New referral: Kerrawarry Power Station",
-      "content_text": "Reference 2026/10686 - Jurisdiction: NSW - Category: Energy Generation and Supply (non-renewable) - Type: Referral (S68) - Status: Awaiting Delegate Decision",
-      "content_html": "<p>Reference 2026/10686 - Jurisdiction: NSW - Category: Energy Generation and Supply (non-renewable) - Type: Referral (S68) - Status: Awaiting Delegate Decision</p>",
-      "date_published": "2026-11-12T00:00:00Z",
-      "tags": [
-        "added",
-        "NSW",
-        "Energy Generation and Supply (non-renewable)"
       ]
     }
   ]

@@ -6,8 +6,71 @@
     <atom:link href="https://pubdiff.github.io/epbc-tracker/feed/residential-development.xml" rel="self" type="application/rss+xml" />
     <description>EPBC Act referral changes in the Residential Development category.</description>
     <language>en-au</language>
-    <lastBuildDate>Thu, 10 Dec 2026 08:46:20 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 01:21:30 GMT</lastBuildDate>
     <copyright>EPBC referrals data © Commonwealth of Australia (DCCEEW). Feed CC-BY-4.0 pubdiff.</copyright>
+    <item>
+      <title>New referral: South Ripley Urban Development Project</title>
+      <link>https://pubdiff.github.io/epbc-tracker/r/2026-10724</link>
+      <guid isPermaLink="false">urn:epbc-tracker:added:2026/10724:2026-12-17</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Reference 2026/10724 - Jurisdiction: QLD - Category: Residential Development - Type: Referral (S68) - Status: Awaiting Delegate Decision</description>
+    </item>
+    <item>
+      <title>New referral: Residential Development Project</title>
+      <link>https://pubdiff.github.io/epbc-tracker/r/2026-10725</link>
+      <guid isPermaLink="false">urn:epbc-tracker:added:2026/10725:2026-12-17</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Reference 2026/10725 - Jurisdiction: QLD - Category: Residential Development - Type: Referral (S68) - Status: Awaiting Delegate Decision</description>
+    </item>
+    <item>
+      <title>New referral: 128 Bryants Road, Ripley Residential Development</title>
+      <link>https://pubdiff.github.io/epbc-tracker/r/2026-10731</link>
+      <guid isPermaLink="false">urn:epbc-tracker:added:2026/10731:2026-12-17</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Reference 2026/10731 - Jurisdiction: QLD - Category: Residential Development - Type: Referral (S68) - Status: Awaiting Delegate Decision</description>
+    </item>
+    <item>
+      <title>New referral: Residential Development</title>
+      <link>https://pubdiff.github.io/epbc-tracker/r/2026-10732</link>
+      <guid isPermaLink="false">urn:epbc-tracker:added:2026/10732:2026-12-17</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Reference 2026/10732 - Jurisdiction: QLD - Category: Residential Development - Type: Referral (S68) - Status: Awaiting Delegate Decision</description>
+    </item>
+    <item>
+      <title>New referral: Elimbah Residential Development Project</title>
+      <link>https://pubdiff.github.io/epbc-tracker/r/2026-10737</link>
+      <guid isPermaLink="false">urn:epbc-tracker:added:2026/10737:2026-12-17</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Reference 2026/10737 - Jurisdiction: QLD - Category: Residential Development - Type: Referral (S68) - Status: Awaiting Delegate Decision</description>
+    </item>
+    <item>
+      <title>New referral: Vedanta Precinct Development</title>
+      <link>https://pubdiff.github.io/epbc-tracker/r/2026-10738</link>
+      <guid isPermaLink="false">urn:epbc-tracker:added:2026/10738:2026-12-17</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Reference 2026/10738 - Jurisdiction: QLD - Category: Residential Development - Type: Referral (S68) - Status: Awaiting Delegate Decision</description>
+    </item>
+    <item>
+      <title>New referral: Residential Development</title>
+      <link>https://pubdiff.github.io/epbc-tracker/r/2026-10742</link>
+      <guid isPermaLink="false">urn:epbc-tracker:added:2026/10742:2026-12-17</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Reference 2026/10742 - Jurisdiction: QLD - Category: Residential Development - Type: Referral (S68) - Status: Awaiting Delegate Decision</description>
+    </item>
+    <item>
+      <title>New referral: Kings Hill Development Precinct 6 and 7</title>
+      <link>https://pubdiff.github.io/epbc-tracker/r/2026-10747</link>
+      <guid isPermaLink="false">urn:epbc-tracker:added:2026/10747:2026-12-17</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Reference 2026/10747 - Jurisdiction: NSW - Category: Residential Development - Type: Referral (S68) - Status: Awaiting Delegate Decision</description>
+    </item>
+    <item>
+      <title>New referral: Yanchep City Centre Development - Proposed Lots 2 and 3</title>
+      <link>https://pubdiff.github.io/epbc-tracker/r/2026-10782</link>
+      <guid isPermaLink="false">urn:epbc-tracker:added:2026/10782:2026-12-17</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Reference 2026/10782 - Jurisdiction: WA - Category: Residential Development - Type: Referral (S68) - Status: Referral Decision - Open for Public Comment</description>
+    </item>
     <item>
       <title>New referral: Lot 912 Midland Road, Bushmead Residential Development</title>
       <link>https://pubdiff.github.io/epbc-tracker/r/2026-10775</link>
@@ -70,34 +133,6 @@
       <guid isPermaLink="false">urn:epbc-tracker:added:2026/10650:2026-11-12</guid>
       <pubDate>Thu, 12 Nov 2026 00:00:00 GMT</pubDate>
       <description>Reference 2026/10650 - Jurisdiction: QLD - Category: Residential Development - Type: Referral (S68) - Status: Assessment Commenced</description>
-    </item>
-    <item>
-      <title>New referral: Construction of a mixed use retail and residential development.</title>
-      <link>https://pubdiff.github.io/epbc-tracker/r/2026-10670</link>
-      <guid isPermaLink="false">urn:epbc-tracker:added:2026/10670:2026-11-12</guid>
-      <pubDate>Thu, 12 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Reference 2026/10670 - Jurisdiction: VIC - Category: Residential Development - Type: Referral (S68) - Status: Awaiting Delegate Decision</description>
-    </item>
-    <item>
-      <title>New referral: 101 Jackson Court Residential Development Project</title>
-      <link>https://pubdiff.github.io/epbc-tracker/r/2026-10671</link>
-      <guid isPermaLink="false">urn:epbc-tracker:added:2026/10671:2026-11-12</guid>
-      <pubDate>Thu, 12 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Reference 2026/10671 - Jurisdiction: QLD - Category: Residential Development - Type: Referral (S68) - Status: Awaiting Delegate Decision</description>
-    </item>
-    <item>
-      <title>New referral: South East Leopold Growth Area – water infrastructure</title>
-      <link>https://pubdiff.github.io/epbc-tracker/r/2026-10674</link>
-      <guid isPermaLink="false">urn:epbc-tracker:added:2026/10674:2026-11-12</guid>
-      <pubDate>Thu, 12 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Reference 2026/10674 - Jurisdiction: VIC - Category: Residential Development - Type: Referral (S68) - Status: Awaiting Delegate Decision</description>
-    </item>
-    <item>
-      <title>New referral: Residential Development Project</title>
-      <link>https://pubdiff.github.io/epbc-tracker/r/2026-10680</link>
-      <guid isPermaLink="false">urn:epbc-tracker:added:2026/10680:2026-11-12</guid>
-      <pubDate>Thu, 12 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Reference 2026/10680 - Jurisdiction: QLD - Category: Residential Development - Type: Referral (S68) - Status: Referral Decision - Open for Public Comment</description>
     </item>
   </channel>
 </rss>

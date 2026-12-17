@@ -7,6 +7,19 @@
   "language": "en-AU",
   "items": [
     {
+      "id": "urn:epbc-tracker:added:2026/10748:2026-12-17",
+      "url": "https://pubdiff.github.io/epbc-tracker/r/2026-10748",
+      "title": "New referral: Sunday Creek to Bowder Creek, Upgrade Bridges and Wide Centre Line Treatment",
+      "content_text": "Reference 2026/10748 - Jurisdiction: QLD - Category: Transport - Land - Type: Referral (S68) - Status: Awaiting Delegate Decision",
+      "content_html": "<p>Reference 2026/10748 - Jurisdiction: QLD - Category: Transport - Land - Type: Referral (S68) - Status: Awaiting Delegate Decision</p>",
+      "date_published": "2026-12-17T00:00:00Z",
+      "tags": [
+        "added",
+        "QLD",
+        "Transport - Land"
+      ]
+    },
+    {
       "id": "urn:epbc-tracker:added:2026/10786:2026-12-10",
       "url": "https://pubdiff.github.io/epbc-tracker/r/2026-10786",
       "title": "New referral: North Johnstone River Bridge Replacement",
@@ -38,19 +51,6 @@
       "title": "New referral: George Alexander Way Upgrade",
       "content_text": "Reference 2026/10653 - Jurisdiction: QLD - Category: Transport - Land - Type: Referral (S68) - Status: Referral Decision - Open for Public Comment",
       "content_html": "<p>Reference 2026/10653 - Jurisdiction: QLD - Category: Transport - Land - Type: Referral (S68) - Status: Referral Decision - Open for Public Comment</p>",
-      "date_published": "2026-11-12T00:00:00Z",
-      "tags": [
-        "added",
-        "QLD",
-        "Transport - Land"
-      ]
-    },
-    {
-      "id": "urn:epbc-tracker:added:2026/10663:2026-11-12",
-      "url": "https://pubdiff.github.io/epbc-tracker/r/2026-10663",
-      "title": "New referral: Suncoast Beach Drive and South Coolum Road Extensions",
-      "content_text": "Reference 2026/10663 - Jurisdiction: QLD - Category: Transport - Land - Type: Referral (S68) - Status: Assessment Commenced",
-      "content_html": "<p>Reference 2026/10663 - Jurisdiction: QLD - Category: Transport - Land - Type: Referral (S68) - Status: Assessment Commenced</p>",
       "date_published": "2026-11-12T00:00:00Z",
       "tags": [
         "added",

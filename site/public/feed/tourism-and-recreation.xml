@@ -6,8 +6,22 @@
     <atom:link href="https://pubdiff.github.io/epbc-tracker/feed/tourism-and-recreation.xml" rel="self" type="application/rss+xml" />
     <description>EPBC Act referral changes in the Tourism and Recreation category.</description>
     <language>en-au</language>
-    <lastBuildDate>Thu, 10 Dec 2026 08:46:20 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 01:21:30 GMT</lastBuildDate>
     <copyright>EPBC referrals data © Commonwealth of Australia (DCCEEW). Feed CC-BY-4.0 pubdiff.</copyright>
+    <item>
+      <title>New referral: Canberra Aquatic Centre</title>
+      <link>https://pubdiff.github.io/epbc-tracker/r/2026-10760</link>
+      <guid isPermaLink="false">urn:epbc-tracker:added:2026/10760:2026-12-17</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Reference 2026/10760 - Jurisdiction: ACT - Category: Tourism and Recreation - Type: Referral (S68) - Status: Awaiting Delegate Decision</description>
+    </item>
+    <item>
+      <title>New referral: Stormwater Management and Rehabilitation at Lake Apex Park</title>
+      <link>https://pubdiff.github.io/epbc-tracker/r/2026-10790</link>
+      <guid isPermaLink="false">urn:epbc-tracker:added:2026/10790:2026-12-17</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Reference 2026/10790 - Jurisdiction: QLD - Category: Tourism and Recreation - Type: Referral (S68) - Status: Referral Decision - Open for Public Comment</description>
+    </item>
     <item>
       <title>New referral: Adelaide Circuit Redevelopment (ACR) Project</title>
       <link>https://pubdiff.github.io/epbc-tracker/r/2026-10637</link>
@@ -21,13 +35,6 @@
       <guid isPermaLink="false">urn:epbc-tracker:added:2026/10648:2026-11-12</guid>
       <pubDate>Thu, 12 Nov 2026 00:00:00 GMT</pubDate>
       <description>Reference 2026/10648 - Jurisdiction: QLD - Category: Tourism and Recreation - Type: Referral (S68) - Status: Referral Decision Made</description>
-    </item>
-    <item>
-      <title>New referral: Gold Coast Oceanway Project</title>
-      <link>https://pubdiff.github.io/epbc-tracker/r/2026-10673</link>
-      <guid isPermaLink="false">urn:epbc-tracker:added:2026/10673:2026-11-12</guid>
-      <pubDate>Thu, 12 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Reference 2026/10673 - Jurisdiction: QLD - Category: Tourism and Recreation - Type: Referral (S68) - Status: Referral Decision - Open for Public Comment</description>
     </item>
   </channel>
 </rss>

@@ -6,8 +6,288 @@
     <atom:link href="https://pubdiff.github.io/epbc-tracker/feed.xml" rel="self" type="application/rss+xml" />
     <description>Weekly diff of every EPBC Act referral. Tracks new submissions, decisions, and status changes. A pubdiff tracker.</description>
     <language>en-au</language>
-    <lastBuildDate>Thu, 10 Dec 2026 08:46:20 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 01:21:30 GMT</lastBuildDate>
     <copyright>EPBC referrals data © Commonwealth of Australia (DCCEEW). Feed CC-BY-4.0 pubdiff.</copyright>
+    <item>
+      <title>New referral: Belyando Energy</title>
+      <link>https://pubdiff.github.io/epbc-tracker/r/2026-10713</link>
+      <guid isPermaLink="false">urn:epbc-tracker:added:2026/10713:2026-12-17</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Reference 2026/10713 - Jurisdiction: QLD - Category: Energy Generation and Supply (renewable) - Type: Referral (S68) - Status: Awaiting Delegate Decision</description>
+    </item>
+    <item>
+      <title>New referral: Liddell South Precinct Enabling Works</title>
+      <link>https://pubdiff.github.io/epbc-tracker/r/2026-10714</link>
+      <guid isPermaLink="false">urn:epbc-tracker:added:2026/10714:2026-12-17</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Reference 2026/10714 - Jurisdiction: NSW - Category: Energy Generation and Supply (non-renewable) - Type: Referral (S68) - Status: Awaiting Delegate Decision</description>
+    </item>
+    <item>
+      <title>New referral: Image Flat Quarry Expansion Project</title>
+      <link>https://pubdiff.github.io/epbc-tracker/r/2026-10715</link>
+      <guid isPermaLink="false">urn:epbc-tracker:added:2026/10715:2026-12-17</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Reference 2026/10715 - Jurisdiction: QLD - Category: Mining - Type: Referral (S68) - Status: Awaiting Delegate Decision</description>
+    </item>
+    <item>
+      <title>New referral: Livingstone Solar Farm and BESS</title>
+      <link>https://pubdiff.github.io/epbc-tracker/r/2026-10717</link>
+      <guid isPermaLink="false">urn:epbc-tracker:added:2026/10717:2026-12-17</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Reference 2026/10717 - Jurisdiction: NSW - Category: Energy Generation and Supply (renewable) - Type: Referral (S68) - Status: Awaiting Delegate Decision</description>
+    </item>
+    <item>
+      <title>New referral: Goonumbla Solar Farm - Addition of Battery Energy Storage System</title>
+      <link>https://pubdiff.github.io/epbc-tracker/r/2026-10721</link>
+      <guid isPermaLink="false">urn:epbc-tracker:added:2026/10721:2026-12-17</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Reference 2026/10721 - Jurisdiction: NSW - Category: Energy Generation and Supply (renewable) - Type: Referral (S68) - Status: Awaiting Delegate Decision</description>
+    </item>
+    <item>
+      <title>New referral: Development of adjoining Battery Energy Storage System to existing Kerang Solar Plant</title>
+      <link>https://pubdiff.github.io/epbc-tracker/r/2026-10722</link>
+      <guid isPermaLink="false">urn:epbc-tracker:added:2026/10722:2026-12-17</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Reference 2026/10722 - Jurisdiction: VIC - Category: Energy Generation and Supply (renewable) - Type: Referral (S68) - Status: Awaiting Delegate Decision</description>
+    </item>
+    <item>
+      <title>New referral: The Kariyarra Water Scheme</title>
+      <link>https://pubdiff.github.io/epbc-tracker/r/2026-10723</link>
+      <guid isPermaLink="false">urn:epbc-tracker:added:2026/10723:2026-12-17</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Reference 2026/10723 - Jurisdiction: WA - Category: Water Management and Use - Type: Referral (S68) - Status: Awaiting Delegate Decision</description>
+    </item>
+    <item>
+      <title>New referral: South Ripley Urban Development Project</title>
+      <link>https://pubdiff.github.io/epbc-tracker/r/2026-10724</link>
+      <guid isPermaLink="false">urn:epbc-tracker:added:2026/10724:2026-12-17</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Reference 2026/10724 - Jurisdiction: QLD - Category: Residential Development - Type: Referral (S68) - Status: Awaiting Delegate Decision</description>
+    </item>
+    <item>
+      <title>New referral: Residential Development Project</title>
+      <link>https://pubdiff.github.io/epbc-tracker/r/2026-10725</link>
+      <guid isPermaLink="false">urn:epbc-tracker:added:2026/10725:2026-12-17</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Reference 2026/10725 - Jurisdiction: QLD - Category: Residential Development - Type: Referral (S68) - Status: Awaiting Delegate Decision</description>
+    </item>
+    <item>
+      <title>New referral: Mardie A - Mesquite Eradication and Pastoral Rehabilitation</title>
+      <link>https://pubdiff.github.io/epbc-tracker/r/2026-10727</link>
+      <guid isPermaLink="false">urn:epbc-tracker:added:2026/10727:2026-12-17</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Reference 2026/10727 - Jurisdiction: WA - Category: Agriculture and Forestry - Type: Referral (S68) - Status: Awaiting Delegate Decision</description>
+    </item>
+    <item>
+      <title>New referral: 128 Bryants Road, Ripley Residential Development</title>
+      <link>https://pubdiff.github.io/epbc-tracker/r/2026-10731</link>
+      <guid isPermaLink="false">urn:epbc-tracker:added:2026/10731:2026-12-17</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Reference 2026/10731 - Jurisdiction: QLD - Category: Residential Development - Type: Referral (S68) - Status: Awaiting Delegate Decision</description>
+    </item>
+    <item>
+      <title>New referral: Residential Development</title>
+      <link>https://pubdiff.github.io/epbc-tracker/r/2026-10732</link>
+      <guid isPermaLink="false">urn:epbc-tracker:added:2026/10732:2026-12-17</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Reference 2026/10732 - Jurisdiction: QLD - Category: Residential Development - Type: Referral (S68) - Status: Awaiting Delegate Decision</description>
+    </item>
+    <item>
+      <title>New referral: Moolarben Coal Complex – Stage 2 Optimisation Modification</title>
+      <link>https://pubdiff.github.io/epbc-tracker/r/2026-10733</link>
+      <guid isPermaLink="false">urn:epbc-tracker:added:2026/10733:2026-12-17</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Reference 2026/10733 - Jurisdiction: NSW - Category: Mining - Type: Referral (S68) - Status: Awaiting Delegate Decision</description>
+    </item>
+    <item>
+      <title>New referral: Emergency translocation of red handfish from the wild into captivity during a marine heatwave.</title>
+      <link>https://pubdiff.github.io/epbc-tracker/r/2026-10735</link>
+      <guid isPermaLink="false">urn:epbc-tracker:added:2026/10735:2026-12-17</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Reference 2026/10735 - Jurisdiction: TAS - Category: Natural Resources Management - Type: Referral (S68) - Status: Awaiting Delegate Decision</description>
+    </item>
+    <item>
+      <title>New referral: North to East Australia Pipeline (Stage 2) - QLD Pipeline Section</title>
+      <link>https://pubdiff.github.io/epbc-tracker/r/2026-10736</link>
+      <guid isPermaLink="false">urn:epbc-tracker:added:2026/10736:2026-12-17</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Reference 2026/10736 - Jurisdiction: QLD - Category: Energy Generation and Supply (non-renewable) - Type: Referral (S68) - Status: Awaiting Delegate Decision</description>
+    </item>
+    <item>
+      <title>New referral: Elimbah Residential Development Project</title>
+      <link>https://pubdiff.github.io/epbc-tracker/r/2026-10737</link>
+      <guid isPermaLink="false">urn:epbc-tracker:added:2026/10737:2026-12-17</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Reference 2026/10737 - Jurisdiction: QLD - Category: Residential Development - Type: Referral (S68) - Status: Awaiting Delegate Decision</description>
+    </item>
+    <item>
+      <title>New referral: Vedanta Precinct Development</title>
+      <link>https://pubdiff.github.io/epbc-tracker/r/2026-10738</link>
+      <guid isPermaLink="false">urn:epbc-tracker:added:2026/10738:2026-12-17</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Reference 2026/10738 - Jurisdiction: QLD - Category: Residential Development - Type: Referral (S68) - Status: Awaiting Delegate Decision</description>
+    </item>
+    <item>
+      <title>New referral: Renewable Energy Facility Solar Farm and Battery Energy Storage System</title>
+      <link>https://pubdiff.github.io/epbc-tracker/r/2026-10739</link>
+      <guid isPermaLink="false">urn:epbc-tracker:added:2026/10739:2026-12-17</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Reference 2026/10739 - Jurisdiction: QLD - Category: Energy Generation and Supply (renewable) - Type: Referral (S68) - Status: Awaiting Delegate Decision</description>
+    </item>
+    <item>
+      <title>New referral: Samphire Uranium Project – in-situ recovery uranium mine, processing plant and associated infrastructure</title>
+      <link>https://pubdiff.github.io/epbc-tracker/r/2026-10741</link>
+      <guid isPermaLink="false">urn:epbc-tracker:added:2026/10741:2026-12-17</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Reference 2026/10741 - Jurisdiction: SA - Category: Mining - Type: Referral (S68) - Status: Awaiting Delegate Decision</description>
+    </item>
+    <item>
+      <title>New referral: Residential Development</title>
+      <link>https://pubdiff.github.io/epbc-tracker/r/2026-10742</link>
+      <guid isPermaLink="false">urn:epbc-tracker:added:2026/10742:2026-12-17</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Reference 2026/10742 - Jurisdiction: QLD - Category: Residential Development - Type: Referral (S68) - Status: Awaiting Delegate Decision</description>
+    </item>
+    <item>
+      <title>New referral: Blue Rock Quarry Expansion Project</title>
+      <link>https://pubdiff.github.io/epbc-tracker/r/2026-10744</link>
+      <guid isPermaLink="false">urn:epbc-tracker:added:2026/10744:2026-12-17</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Reference 2026/10744 - Jurisdiction: QLD - Category: Mining - Type: Referral (S68) - Status: Awaiting Delegate Decision</description>
+    </item>
+    <item>
+      <title>New referral: Clearing of rehabilitated vegetation for Jandabup Sand Quarry extension</title>
+      <link>https://pubdiff.github.io/epbc-tracker/r/2026-10746</link>
+      <guid isPermaLink="false">urn:epbc-tracker:added:2026/10746:2026-12-17</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Reference 2026/10746 - Jurisdiction: WA - Category: Mining - Type: Referral (S68) - Status: Awaiting Delegate Decision</description>
+    </item>
+    <item>
+      <title>New referral: Kings Hill Development Precinct 6 and 7</title>
+      <link>https://pubdiff.github.io/epbc-tracker/r/2026-10747</link>
+      <guid isPermaLink="false">urn:epbc-tracker:added:2026/10747:2026-12-17</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Reference 2026/10747 - Jurisdiction: NSW - Category: Residential Development - Type: Referral (S68) - Status: Awaiting Delegate Decision</description>
+    </item>
+    <item>
+      <title>New referral: Sunday Creek to Bowder Creek, Upgrade Bridges and Wide Centre Line Treatment</title>
+      <link>https://pubdiff.github.io/epbc-tracker/r/2026-10748</link>
+      <guid isPermaLink="false">urn:epbc-tracker:added:2026/10748:2026-12-17</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Reference 2026/10748 - Jurisdiction: QLD - Category: Transport - Land - Type: Referral (S68) - Status: Awaiting Delegate Decision</description>
+    </item>
+    <item>
+      <title>New referral: EPBC ACT – DUE DILIGENCE ASSESSMENT   CAIRNS VILLA AND LEISURE PARK Lot 20SP262379.</title>
+      <link>https://pubdiff.github.io/epbc-tracker/r/2026-10756</link>
+      <guid isPermaLink="false">urn:epbc-tracker:added:2026/10756:2026-12-17</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Reference 2026/10756 - Jurisdiction: QLD - Category: Commercial Development - Type: Referral (S68) - Status: Awaiting Delegate Decision</description>
+    </item>
+    <item>
+      <title>New referral: Canberra Aquatic Centre</title>
+      <link>https://pubdiff.github.io/epbc-tracker/r/2026-10760</link>
+      <guid isPermaLink="false">urn:epbc-tracker:added:2026/10760:2026-12-17</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Reference 2026/10760 - Jurisdiction: ACT - Category: Tourism and Recreation - Type: Referral (S68) - Status: Awaiting Delegate Decision</description>
+    </item>
+    <item>
+      <title>New referral: Cleve Wind Farm</title>
+      <link>https://pubdiff.github.io/epbc-tracker/r/2026-10762</link>
+      <guid isPermaLink="false">urn:epbc-tracker:added:2026/10762:2026-12-17</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Reference 2026/10762 - Jurisdiction: SA - Category: Energy Generation and Supply (renewable) - Type: Referral (S68) - Status: Awaiting Delegate Decision</description>
+    </item>
+    <item>
+      <title>New referral: Yanchep City Centre Development - Proposed Lots 2 and 3</title>
+      <link>https://pubdiff.github.io/epbc-tracker/r/2026-10782</link>
+      <guid isPermaLink="false">urn:epbc-tracker:added:2026/10782:2026-12-17</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Reference 2026/10782 - Jurisdiction: WA - Category: Residential Development - Type: Referral (S68) - Status: Referral Decision - Open for Public Comment</description>
+    </item>
+    <item>
+      <title>New referral: Abydos Mine Rehabilitation and Closure Phase</title>
+      <link>https://pubdiff.github.io/epbc-tracker/r/2026-10787</link>
+      <guid isPermaLink="false">urn:epbc-tracker:added:2026/10787:2026-12-17</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Reference 2026/10787 - Jurisdiction: WA - Category: Mining - Type: Referral (S68) - Status: Referral Decision - Open for Public Comment</description>
+    </item>
+    <item>
+      <title>New referral: Stormwater Management and Rehabilitation at Lake Apex Park</title>
+      <link>https://pubdiff.github.io/epbc-tracker/r/2026-10790</link>
+      <guid isPermaLink="false">urn:epbc-tracker:added:2026/10790:2026-12-17</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Reference 2026/10790 - Jurisdiction: QLD - Category: Tourism and Recreation - Type: Referral (S68) - Status: Referral Decision - Open for Public Comment</description>
+    </item>
+    <item>
+      <title>Condition variation being considered: 2009/4905</title>
+      <link>https://pubdiff.github.io/epbc-tracker/r/2009-4905</link>
+      <guid isPermaLink="false">urn:epbc-tracker:change:2009/4905:2026-12-17:3</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <description>2009/4905 - status: &quot;Approval Decision Made&quot; → &quot;Condition variation being considered&quot;; decision: &quot;Controlled Action&quot; → &quot;(none)&quot;; determination: &quot;CA&quot; → &quot;(none)&quot;</description>
+    </item>
+    <item>
+      <title>Approval Decision made: 2010/5782</title>
+      <link>https://pubdiff.github.io/epbc-tracker/r/2010-5782</link>
+      <guid isPermaLink="false">urn:epbc-tracker:change:2010/5782:2026-12-17:3</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <description>2010/5782 - status: &quot;Approval Decision Made&quot; → &quot;Approval Decision made&quot;; decision: &quot;Controlled Action&quot; → &quot;(none)&quot;; determination: &quot;CA&quot; → &quot;(none)&quot;</description>
+    </item>
+    <item>
+      <title>Approval Decision made: 2012/6378</title>
+      <link>https://pubdiff.github.io/epbc-tracker/r/2012-6378</link>
+      <guid isPermaLink="false">urn:epbc-tracker:change:2012/6378:2026-12-17:3</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <description>2012/6378 - status: &quot;Approval Decision Made&quot; → &quot;Approval Decision made&quot;; decision: &quot;Controlled Action&quot; → &quot;(none)&quot;; determination: &quot;CA&quot; → &quot;(none)&quot;</description>
+    </item>
+    <item>
+      <title>Approval Decision made: 2017/8112</title>
+      <link>https://pubdiff.github.io/epbc-tracker/r/2017-8112</link>
+      <guid isPermaLink="false">urn:epbc-tracker:change:2017/8112:2026-12-17:3</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <description>2017/8112 - status: &quot;Approval Decision Made&quot; → &quot;Approval Decision made&quot;; decision: &quot;Controlled Action&quot; → &quot;(none)&quot;; determination: &quot;CA&quot; → &quot;(none)&quot;</description>
+    </item>
+    <item>
+      <title>Condition variation being considered: 2021/8968</title>
+      <link>https://pubdiff.github.io/epbc-tracker/r/2021-8968</link>
+      <guid isPermaLink="false">urn:epbc-tracker:change:2021/8968:2026-12-17:4</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <description>2021/8968 - status: &quot;S132 - Awaiting Information&quot; → &quot;Condition variation being considered&quot;; stage: &quot;Proposed Decision&quot; → &quot;Post-Approval&quot;; decision: &quot;Controlled Action&quot; → &quot;(none)&quot;; determination: &quot;CA&quot; → &quot;(none)&quot;</description>
+    </item>
+    <item>
+      <title>Considering Final Decision: 2022/09364</title>
+      <link>https://pubdiff.github.io/epbc-tracker/r/2022-09364</link>
+      <guid isPermaLink="false">urn:epbc-tracker:change:2022/09364:2026-12-17:2</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <description>2022/09364 - status: &quot;Assessment Approach Determined&quot; → &quot;Considering Final Decision&quot;; stage: &quot;Assessment&quot; → &quot;Approval&quot;</description>
+    </item>
+    <item>
+      <title>Awaiting additional information: 2022/09403</title>
+      <link>https://pubdiff.github.io/epbc-tracker/r/2022-09403</link>
+      <guid isPermaLink="false">urn:epbc-tracker:change:2022/09403:2026-12-17:1</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <description>2022/09403 - status: &quot;Referral Published&quot; → &quot;Awaiting additional information&quot;</description>
+    </item>
+    <item>
+      <title>Approval Decision made: 2022/09423</title>
+      <link>https://pubdiff.github.io/epbc-tracker/r/2022-09423</link>
+      <guid isPermaLink="false">urn:epbc-tracker:change:2022/09423:2026-12-17:2</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <description>2022/09423 - status: &quot;Assessment Approach Determined&quot; → &quot;Approval Decision made&quot;; stage: &quot;Assessment&quot; → &quot;Post-Approval&quot;</description>
+    </item>
+    <item>
+      <title>Approval Decision made: 2023/09733</title>
+      <link>https://pubdiff.github.io/epbc-tracker/r/2023-09733</link>
+      <guid isPermaLink="false">urn:epbc-tracker:change:2023/09733:2026-12-17:2</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <description>2023/09733 - status: &quot;Assessment Approach Determined&quot; → &quot;Approval Decision made&quot;; stage: &quot;Assessment&quot; → &quot;Post-Approval&quot;</description>
+    </item>
+    <item>
+      <title>Direction to Publish Draft Public Environment Report Issued: 2023/09752</title>
+      <link>https://pubdiff.github.io/epbc-tracker/r/2023-09752</link>
+      <guid isPermaLink="false">urn:epbc-tracker:change:2023/09752:2026-12-17:1</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <description>2023/09752 - status: &quot;Assessment Approach Determined&quot; → &quot;Direction to Publish Draft Public Environment Report Issued&quot;</description>
+    </item>
     <item>
       <title>New referral: North Pine Dam Improvement Project – Concrete Dam, Primary Spillway and Auxiliary Spillway Package</title>
       <link>https://pubdiff.github.io/epbc-tracker/r/2026-10720</link>
@@ -427,286 +707,6 @@
       <guid isPermaLink="false">urn:epbc-tracker:added:2026/10653:2026-11-12</guid>
       <pubDate>Thu, 12 Nov 2026 00:00:00 GMT</pubDate>
       <description>Reference 2026/10653 - Jurisdiction: QLD - Category: Transport - Land - Type: Referral (S68) - Status: Referral Decision - Open for Public Comment</description>
-    </item>
-    <item>
-      <title>New referral: Meridien - Renewable Energy Hub and Data Centre</title>
-      <link>https://pubdiff.github.io/epbc-tracker/r/2026-10654</link>
-      <guid isPermaLink="false">urn:epbc-tracker:added:2026/10654:2026-11-12</guid>
-      <pubDate>Thu, 12 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Reference 2026/10654 - Jurisdiction: WA - Category: Energy Generation and Supply (renewable) - Type: Referral (S68) - Status: Referral Decision - Open for Public Comment</description>
-    </item>
-    <item>
-      <title>New referral: In-situ cement additive trial</title>
-      <link>https://pubdiff.github.io/epbc-tracker/r/2026-10655</link>
-      <guid isPermaLink="false">urn:epbc-tracker:added:2026/10655:2026-11-12</guid>
-      <pubDate>Thu, 12 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Reference 2026/10655 - Jurisdiction: VIC - Category: Science and Research - Type: Referral (S68) - Status: Referral Decision Made</description>
-    </item>
-    <item>
-      <title>New referral: Montrose Quarry Extension</title>
-      <link>https://pubdiff.github.io/epbc-tracker/r/2026-10656</link>
-      <guid isPermaLink="false">urn:epbc-tracker:added:2026/10656:2026-11-12</guid>
-      <pubDate>Thu, 12 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Reference 2026/10656 - Jurisdiction: VIC - Category: Mining - Type: Referral (S68) - Status: Awaiting Delegate Decision</description>
-    </item>
-    <item>
-      <title>New referral: Honeymoon Mine Extension</title>
-      <link>https://pubdiff.github.io/epbc-tracker/r/2026-10657</link>
-      <guid isPermaLink="false">urn:epbc-tracker:added:2026/10657:2026-11-12</guid>
-      <pubDate>Thu, 12 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Reference 2026/10657 - Jurisdiction: SA - Category: Mining - Type: Referral (S68) - Status: Awaiting Delegate Decision</description>
-    </item>
-    <item>
-      <title>New referral: Darnum Battery Energy Storage System</title>
-      <link>https://pubdiff.github.io/epbc-tracker/r/2026-10658</link>
-      <guid isPermaLink="false">urn:epbc-tracker:added:2026/10658:2026-11-12</guid>
-      <pubDate>Thu, 12 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Reference 2026/10658 - Jurisdiction: VIC - Category: Energy Generation and Supply (renewable) - Type: Referral (S68) - Status: Awaiting Delegate Decision</description>
-    </item>
-    <item>
-      <title>New referral: Sunrise Bauxite Project</title>
-      <link>https://pubdiff.github.io/epbc-tracker/r/2026-10659</link>
-      <guid isPermaLink="false">urn:epbc-tracker:added:2026/10659:2026-11-12</guid>
-      <pubDate>Thu, 12 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Reference 2026/10659 - Jurisdiction: QLD - Category: Mining - Type: Referral (S68) - Status: Awaiting Delegate Decision</description>
-    </item>
-    <item>
-      <title>New referral: Balala Wind Farm</title>
-      <link>https://pubdiff.github.io/epbc-tracker/r/2026-10660</link>
-      <guid isPermaLink="false">urn:epbc-tracker:added:2026/10660:2026-11-12</guid>
-      <pubDate>Thu, 12 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Reference 2026/10660 - Jurisdiction: NSW - Category: Energy Generation and Supply (renewable) - Type: Referral (S68) - Status: Awaiting Assessment Approach Decision</description>
-    </item>
-    <item>
-      <title>New referral: Suncoast Beach Drive and South Coolum Road Extensions</title>
-      <link>https://pubdiff.github.io/epbc-tracker/r/2026-10663</link>
-      <guid isPermaLink="false">urn:epbc-tracker:added:2026/10663:2026-11-12</guid>
-      <pubDate>Thu, 12 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Reference 2026/10663 - Jurisdiction: QLD - Category: Transport - Land - Type: Referral (S68) - Status: Assessment Commenced</description>
-    </item>
-    <item>
-      <title>New referral: Davis Road Recycling and Waste Management Facility Landfill Capping</title>
-      <link>https://pubdiff.github.io/epbc-tracker/r/2026-10664</link>
-      <guid isPermaLink="false">urn:epbc-tracker:added:2026/10664:2026-11-12</guid>
-      <pubDate>Thu, 12 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Reference 2026/10664 - Jurisdiction: WA - Category: Waste Management (non-sewerage) - Type: Referral (S68) - Status: Referral Decision Made</description>
-    </item>
-    <item>
-      <title>New referral: Metropolitan Continuation Project</title>
-      <link>https://pubdiff.github.io/epbc-tracker/r/2026-10665</link>
-      <guid isPermaLink="false">urn:epbc-tracker:added:2026/10665:2026-11-12</guid>
-      <pubDate>Thu, 12 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Reference 2026/10665 - Jurisdiction: NSW - Category: Mining - Type: Referral (S68) - Status: Awaiting additional information</description>
-    </item>
-    <item>
-      <title>New referral: Western Downs Digital Park</title>
-      <link>https://pubdiff.github.io/epbc-tracker/r/2026-10667</link>
-      <guid isPermaLink="false">urn:epbc-tracker:added:2026/10667:2026-11-12</guid>
-      <pubDate>Thu, 12 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Reference 2026/10667 - Jurisdiction: QLD - Category: Telecommunications - Type: Referral (S68) - Status: Awaiting Delegate Decision</description>
-    </item>
-    <item>
-      <title>New referral: Proposed commercial construction of a data centre</title>
-      <link>https://pubdiff.github.io/epbc-tracker/r/2026-10668</link>
-      <guid isPermaLink="false">urn:epbc-tracker:added:2026/10668:2026-11-12</guid>
-      <pubDate>Thu, 12 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Reference 2026/10668 - Jurisdiction: VIC - Category: Commercial Development - Type: Referral (S68) - Status: Awaiting Delegate Decision</description>
-    </item>
-    <item>
-      <title>New referral: Construction of a mixed use retail and residential development.</title>
-      <link>https://pubdiff.github.io/epbc-tracker/r/2026-10670</link>
-      <guid isPermaLink="false">urn:epbc-tracker:added:2026/10670:2026-11-12</guid>
-      <pubDate>Thu, 12 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Reference 2026/10670 - Jurisdiction: VIC - Category: Residential Development - Type: Referral (S68) - Status: Awaiting Delegate Decision</description>
-    </item>
-    <item>
-      <title>New referral: 101 Jackson Court Residential Development Project</title>
-      <link>https://pubdiff.github.io/epbc-tracker/r/2026-10671</link>
-      <guid isPermaLink="false">urn:epbc-tracker:added:2026/10671:2026-11-12</guid>
-      <pubDate>Thu, 12 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Reference 2026/10671 - Jurisdiction: QLD - Category: Residential Development - Type: Referral (S68) - Status: Awaiting Delegate Decision</description>
-    </item>
-    <item>
-      <title>New referral: Yarrabee Coal Mine Project</title>
-      <link>https://pubdiff.github.io/epbc-tracker/r/2026-10672</link>
-      <guid isPermaLink="false">urn:epbc-tracker:added:2026/10672:2026-11-12</guid>
-      <pubDate>Thu, 12 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Reference 2026/10672 - Jurisdiction: QLD - Category: Mining - Type: Referral (S68) - Status: Referral Decision - Open for Public Comment</description>
-    </item>
-    <item>
-      <title>New referral: Gold Coast Oceanway Project</title>
-      <link>https://pubdiff.github.io/epbc-tracker/r/2026-10673</link>
-      <guid isPermaLink="false">urn:epbc-tracker:added:2026/10673:2026-11-12</guid>
-      <pubDate>Thu, 12 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Reference 2026/10673 - Jurisdiction: QLD - Category: Tourism and Recreation - Type: Referral (S68) - Status: Referral Decision - Open for Public Comment</description>
-    </item>
-    <item>
-      <title>New referral: South East Leopold Growth Area – water infrastructure</title>
-      <link>https://pubdiff.github.io/epbc-tracker/r/2026-10674</link>
-      <guid isPermaLink="false">urn:epbc-tracker:added:2026/10674:2026-11-12</guid>
-      <pubDate>Thu, 12 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Reference 2026/10674 - Jurisdiction: VIC - Category: Residential Development - Type: Referral (S68) - Status: Awaiting Delegate Decision</description>
-    </item>
-    <item>
-      <title>New referral: Joel Joel Battery Energy Storage System Project</title>
-      <link>https://pubdiff.github.io/epbc-tracker/r/2026-10675</link>
-      <guid isPermaLink="false">urn:epbc-tracker:added:2026/10675:2026-11-12</guid>
-      <pubDate>Thu, 12 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Reference 2026/10675 - Jurisdiction: VIC - Category: Energy Generation and Supply (renewable) - Type: Referral (S68) - Status: Referral Decision - Open for Public Comment</description>
-    </item>
-    <item>
-      <title>New referral: Residential Development Project</title>
-      <link>https://pubdiff.github.io/epbc-tracker/r/2026-10680</link>
-      <guid isPermaLink="false">urn:epbc-tracker:added:2026/10680:2026-11-12</guid>
-      <pubDate>Thu, 12 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Reference 2026/10680 - Jurisdiction: QLD - Category: Residential Development - Type: Referral (S68) - Status: Referral Decision - Open for Public Comment</description>
-    </item>
-    <item>
-      <title>New referral: Mara Team Testing - Hotfix 51.4</title>
-      <link>https://pubdiff.github.io/epbc-tracker/r/2026-10682</link>
-      <guid isPermaLink="false">urn:epbc-tracker:added:2026/10682:2026-11-12</guid>
-      <pubDate>Thu, 12 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Reference 2026/10682 - Jurisdiction: SA - Category: Commercial Development - Type: Referral (S68) - Status: Cancelled</description>
-    </item>
-    <item>
-      <title>New referral: Foxleigh Coal Mine – Roper Creek Extension Project</title>
-      <link>https://pubdiff.github.io/epbc-tracker/r/2026-10683</link>
-      <guid isPermaLink="false">urn:epbc-tracker:added:2026/10683:2026-11-12</guid>
-      <pubDate>Thu, 12 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Reference 2026/10683 - Jurisdiction: QLD - Category: Mining - Type: Referral (S68) - Status: Awaiting Delegate Decision</description>
-    </item>
-    <item>
-      <title>New referral: Tasman Ring Network Marine Route Survey for Submarine Telecommunication Cable</title>
-      <link>https://pubdiff.github.io/epbc-tracker/r/2026-10684</link>
-      <guid isPermaLink="false">urn:epbc-tracker:added:2026/10684:2026-11-12</guid>
-      <pubDate>Thu, 12 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Reference 2026/10684 - Jurisdiction: CM - Category: Telecommunications - Type: Referral (S68) - Status: Awaiting additional information</description>
-    </item>
-    <item>
-      <title>New referral: Kerrawary Power Station - Lateral Gas Pipeline</title>
-      <link>https://pubdiff.github.io/epbc-tracker/r/2026-10685</link>
-      <guid isPermaLink="false">urn:epbc-tracker:added:2026/10685:2026-11-12</guid>
-      <pubDate>Thu, 12 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Reference 2026/10685 - Jurisdiction: NSW - Category: Energy Generation and Supply (non-renewable) - Type: Referral (S68) - Status: Awaiting Delegate Decision</description>
-    </item>
-    <item>
-      <title>New referral: Kerrawarry Power Station</title>
-      <link>https://pubdiff.github.io/epbc-tracker/r/2026-10686</link>
-      <guid isPermaLink="false">urn:epbc-tracker:added:2026/10686:2026-11-12</guid>
-      <pubDate>Thu, 12 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Reference 2026/10686 - Jurisdiction: NSW - Category: Energy Generation and Supply (non-renewable) - Type: Referral (S68) - Status: Awaiting Delegate Decision</description>
-    </item>
-    <item>
-      <title>New referral: Foxleigh Mine Extension - Pipeline Pit Expansion</title>
-      <link>https://pubdiff.github.io/epbc-tracker/r/2026-10690</link>
-      <guid isPermaLink="false">urn:epbc-tracker:added:2026/10690:2026-11-12</guid>
-      <pubDate>Thu, 12 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Reference 2026/10690 - Jurisdiction: QLD - Category: Mining - Type: Referral (S68) - Status: Referral Decision - Open for Public Comment</description>
-    </item>
-    <item>
-      <title>Approval Decision made: 2024/09768</title>
-      <link>https://pubdiff.github.io/epbc-tracker/r/2024-09768</link>
-      <guid isPermaLink="false">urn:epbc-tracker:change:2024/09768:2026-11-12:2</guid>
-      <pubDate>Thu, 12 Nov 2026 00:00:00 GMT</pubDate>
-      <description>2024/09768 - status: &quot;Considering Final Decision&quot; → &quot;Approval Decision made&quot;; stage: &quot;Approval&quot; → &quot;Post-Approval&quot;</description>
-    </item>
-    <item>
-      <title>Approval Decision made: 2024/09778</title>
-      <link>https://pubdiff.github.io/epbc-tracker/r/2024-09778</link>
-      <guid isPermaLink="false">urn:epbc-tracker:change:2024/09778:2026-11-12:2</guid>
-      <pubDate>Thu, 12 Nov 2026 00:00:00 GMT</pubDate>
-      <description>2024/09778 - status: &quot;Under Assessment&quot; → &quot;Approval Decision made&quot;; stage: &quot;Assessment&quot; → &quot;Post-Approval&quot;</description>
-    </item>
-    <item>
-      <title>Awaiting additional information: 2024/09786</title>
-      <link>https://pubdiff.github.io/epbc-tracker/r/2024-09786</link>
-      <guid isPermaLink="false">urn:epbc-tracker:change:2024/09786:2026-11-12:1</guid>
-      <pubDate>Thu, 12 Nov 2026 00:00:00 GMT</pubDate>
-      <description>2024/09786 - status: &quot;Guidelines Issued&quot; → &quot;Awaiting additional information&quot;</description>
-    </item>
-    <item>
-      <title>Approval Decision made: 2024/09800</title>
-      <link>https://pubdiff.github.io/epbc-tracker/r/2024-09800</link>
-      <guid isPermaLink="false">urn:epbc-tracker:change:2024/09800:2026-11-12:2</guid>
-      <pubDate>Thu, 12 Nov 2026 00:00:00 GMT</pubDate>
-      <description>2024/09800 - status: &quot;Considering Final Decision&quot; → &quot;Approval Decision made&quot;; stage: &quot;Assessment&quot; → &quot;Post-Approval&quot;</description>
-    </item>
-    <item>
-      <title>Approval Decision made: 2024/09809</title>
-      <link>https://pubdiff.github.io/epbc-tracker/r/2024-09809</link>
-      <guid isPermaLink="false">urn:epbc-tracker:change:2024/09809:2026-11-12:2</guid>
-      <pubDate>Thu, 12 Nov 2026 00:00:00 GMT</pubDate>
-      <description>2024/09809 - status: &quot;Considering Final Decision&quot; → &quot;Approval Decision made&quot;; stage: &quot;Approval&quot; → &quot;Post-Approval&quot;</description>
-    </item>
-    <item>
-      <title>Project Withdrawn: 2024/09812</title>
-      <link>https://pubdiff.github.io/epbc-tracker/r/2024-09812</link>
-      <guid isPermaLink="false">urn:epbc-tracker:change:2024/09812:2026-11-12:2</guid>
-      <pubDate>Thu, 12 Nov 2026 00:00:00 GMT</pubDate>
-      <description>2024/09812 - status: &quot;Assessment Commenced&quot; → &quot;Project Withdrawn&quot;; stage: &quot;Assessment&quot; → &quot;Completed&quot;</description>
-    </item>
-    <item>
-      <title>Considering Final Decision: 2024/09825</title>
-      <link>https://pubdiff.github.io/epbc-tracker/r/2024-09825</link>
-      <guid isPermaLink="false">urn:epbc-tracker:change:2024/09825:2026-11-12:2</guid>
-      <pubDate>Thu, 12 Nov 2026 00:00:00 GMT</pubDate>
-      <description>2024/09825 - status: &quot;Assessment Commenced&quot; → &quot;Considering Final Decision&quot;; stage: &quot;Assessment&quot; → &quot;Approval&quot;</description>
-    </item>
-    <item>
-      <title>Under Assessment: 2024/09839</title>
-      <link>https://pubdiff.github.io/epbc-tracker/r/2024-09839</link>
-      <guid isPermaLink="false">urn:epbc-tracker:change:2024/09839:2026-11-12:1</guid>
-      <pubDate>Thu, 12 Nov 2026 00:00:00 GMT</pubDate>
-      <description>2024/09839 - status: &quot;Assessment Commenced&quot; → &quot;Under Assessment&quot;</description>
-    </item>
-    <item>
-      <title>Considering Final Decision: 2024/09848</title>
-      <link>https://pubdiff.github.io/epbc-tracker/r/2024-09848</link>
-      <guid isPermaLink="false">urn:epbc-tracker:change:2024/09848:2026-11-12:2</guid>
-      <pubDate>Thu, 12 Nov 2026 00:00:00 GMT</pubDate>
-      <description>2024/09848 - status: &quot;Under Assessment&quot; → &quot;Considering Final Decision&quot;; stage: &quot;Assessment&quot; → &quot;Approval&quot;</description>
-    </item>
-    <item>
-      <title>Under Assessment: 2024/09859</title>
-      <link>https://pubdiff.github.io/epbc-tracker/r/2024-09859</link>
-      <guid isPermaLink="false">urn:epbc-tracker:change:2024/09859:2026-11-12:1</guid>
-      <pubDate>Thu, 12 Nov 2026 00:00:00 GMT</pubDate>
-      <description>2024/09859 - status: &quot;Assessment Commenced&quot; → &quot;Under Assessment&quot;</description>
-    </item>
-    <item>
-      <title>Approval Decision made: 2024/09874</title>
-      <link>https://pubdiff.github.io/epbc-tracker/r/2024-09874</link>
-      <guid isPermaLink="false">urn:epbc-tracker:change:2024/09874:2026-11-12:2</guid>
-      <pubDate>Thu, 12 Nov 2026 00:00:00 GMT</pubDate>
-      <description>2024/09874 - status: &quot;Final State/Territory Report Received&quot; → &quot;Approval Decision made&quot;; stage: &quot;Assessment&quot; → &quot;Post-Approval&quot;</description>
-    </item>
-    <item>
-      <title>Approval Decision made: 2024/09887</title>
-      <link>https://pubdiff.github.io/epbc-tracker/r/2024-09887</link>
-      <guid isPermaLink="false">urn:epbc-tracker:change:2024/09887:2026-11-12:2</guid>
-      <pubDate>Thu, 12 Nov 2026 00:00:00 GMT</pubDate>
-      <description>2024/09887 - status: &quot;Assessment Approach Determined&quot; → &quot;Approval Decision made&quot;; stage: &quot;Assessment&quot; → &quot;Post-Approval&quot;</description>
-    </item>
-    <item>
-      <title>Approval Decision made: 2024/09907</title>
-      <link>https://pubdiff.github.io/epbc-tracker/r/2024-09907</link>
-      <guid isPermaLink="false">urn:epbc-tracker:change:2024/09907:2026-11-12:1</guid>
-      <pubDate>Thu, 12 Nov 2026 00:00:00 GMT</pubDate>
-      <description>2024/09907 - status: &quot;Condition variation being considered&quot; → &quot;Approval Decision made&quot;</description>
-    </item>
-    <item>
-      <title>Considering Final Decision: 2024/09924</title>
-      <link>https://pubdiff.github.io/epbc-tracker/r/2024-09924</link>
-      <guid isPermaLink="false">urn:epbc-tracker:change:2024/09924:2026-11-12:2</guid>
-      <pubDate>Thu, 12 Nov 2026 00:00:00 GMT</pubDate>
-      <description>2024/09924 - status: &quot;Under Assessment&quot; → &quot;Considering Final Decision&quot;; stage: &quot;Assessment&quot; → &quot;Approval&quot;</description>
-    </item>
-    <item>
-      <title>Under Assessment: 2024/09936</title>
-      <link>https://pubdiff.github.io/epbc-tracker/r/2024-09936</link>
-      <guid isPermaLink="false">urn:epbc-tracker:change:2024/09936:2026-11-12:1</guid>
-      <pubDate>Thu, 12 Nov 2026 00:00:00 GMT</pubDate>
-      <description>2024/09936 - status: &quot;Assessment Approach Determined&quot; → &quot;Under Assessment&quot;</description>
     </item>
   </channel>
 </rss>

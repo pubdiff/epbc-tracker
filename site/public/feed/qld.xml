@@ -6,8 +6,113 @@
     <atom:link href="https://pubdiff.github.io/epbc-tracker/feed/qld.xml" rel="self" type="application/rss+xml" />
     <description>EPBC Act referral changes where the primary jurisdiction is QLD.</description>
     <language>en-au</language>
-    <lastBuildDate>Thu, 10 Dec 2026 08:46:20 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 01:21:30 GMT</lastBuildDate>
     <copyright>EPBC referrals data © Commonwealth of Australia (DCCEEW). Feed CC-BY-4.0 pubdiff.</copyright>
+    <item>
+      <title>New referral: Belyando Energy</title>
+      <link>https://pubdiff.github.io/epbc-tracker/r/2026-10713</link>
+      <guid isPermaLink="false">urn:epbc-tracker:added:2026/10713:2026-12-17</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Reference 2026/10713 - Jurisdiction: QLD - Category: Energy Generation and Supply (renewable) - Type: Referral (S68) - Status: Awaiting Delegate Decision</description>
+    </item>
+    <item>
+      <title>New referral: Image Flat Quarry Expansion Project</title>
+      <link>https://pubdiff.github.io/epbc-tracker/r/2026-10715</link>
+      <guid isPermaLink="false">urn:epbc-tracker:added:2026/10715:2026-12-17</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Reference 2026/10715 - Jurisdiction: QLD - Category: Mining - Type: Referral (S68) - Status: Awaiting Delegate Decision</description>
+    </item>
+    <item>
+      <title>New referral: South Ripley Urban Development Project</title>
+      <link>https://pubdiff.github.io/epbc-tracker/r/2026-10724</link>
+      <guid isPermaLink="false">urn:epbc-tracker:added:2026/10724:2026-12-17</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Reference 2026/10724 - Jurisdiction: QLD - Category: Residential Development - Type: Referral (S68) - Status: Awaiting Delegate Decision</description>
+    </item>
+    <item>
+      <title>New referral: Residential Development Project</title>
+      <link>https://pubdiff.github.io/epbc-tracker/r/2026-10725</link>
+      <guid isPermaLink="false">urn:epbc-tracker:added:2026/10725:2026-12-17</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Reference 2026/10725 - Jurisdiction: QLD - Category: Residential Development - Type: Referral (S68) - Status: Awaiting Delegate Decision</description>
+    </item>
+    <item>
+      <title>New referral: 128 Bryants Road, Ripley Residential Development</title>
+      <link>https://pubdiff.github.io/epbc-tracker/r/2026-10731</link>
+      <guid isPermaLink="false">urn:epbc-tracker:added:2026/10731:2026-12-17</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Reference 2026/10731 - Jurisdiction: QLD - Category: Residential Development - Type: Referral (S68) - Status: Awaiting Delegate Decision</description>
+    </item>
+    <item>
+      <title>New referral: Residential Development</title>
+      <link>https://pubdiff.github.io/epbc-tracker/r/2026-10732</link>
+      <guid isPermaLink="false">urn:epbc-tracker:added:2026/10732:2026-12-17</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Reference 2026/10732 - Jurisdiction: QLD - Category: Residential Development - Type: Referral (S68) - Status: Awaiting Delegate Decision</description>
+    </item>
+    <item>
+      <title>New referral: North to East Australia Pipeline (Stage 2) - QLD Pipeline Section</title>
+      <link>https://pubdiff.github.io/epbc-tracker/r/2026-10736</link>
+      <guid isPermaLink="false">urn:epbc-tracker:added:2026/10736:2026-12-17</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Reference 2026/10736 - Jurisdiction: QLD - Category: Energy Generation and Supply (non-renewable) - Type: Referral (S68) - Status: Awaiting Delegate Decision</description>
+    </item>
+    <item>
+      <title>New referral: Elimbah Residential Development Project</title>
+      <link>https://pubdiff.github.io/epbc-tracker/r/2026-10737</link>
+      <guid isPermaLink="false">urn:epbc-tracker:added:2026/10737:2026-12-17</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Reference 2026/10737 - Jurisdiction: QLD - Category: Residential Development - Type: Referral (S68) - Status: Awaiting Delegate Decision</description>
+    </item>
+    <item>
+      <title>New referral: Vedanta Precinct Development</title>
+      <link>https://pubdiff.github.io/epbc-tracker/r/2026-10738</link>
+      <guid isPermaLink="false">urn:epbc-tracker:added:2026/10738:2026-12-17</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Reference 2026/10738 - Jurisdiction: QLD - Category: Residential Development - Type: Referral (S68) - Status: Awaiting Delegate Decision</description>
+    </item>
+    <item>
+      <title>New referral: Renewable Energy Facility Solar Farm and Battery Energy Storage System</title>
+      <link>https://pubdiff.github.io/epbc-tracker/r/2026-10739</link>
+      <guid isPermaLink="false">urn:epbc-tracker:added:2026/10739:2026-12-17</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Reference 2026/10739 - Jurisdiction: QLD - Category: Energy Generation and Supply (renewable) - Type: Referral (S68) - Status: Awaiting Delegate Decision</description>
+    </item>
+    <item>
+      <title>New referral: Residential Development</title>
+      <link>https://pubdiff.github.io/epbc-tracker/r/2026-10742</link>
+      <guid isPermaLink="false">urn:epbc-tracker:added:2026/10742:2026-12-17</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Reference 2026/10742 - Jurisdiction: QLD - Category: Residential Development - Type: Referral (S68) - Status: Awaiting Delegate Decision</description>
+    </item>
+    <item>
+      <title>New referral: Blue Rock Quarry Expansion Project</title>
+      <link>https://pubdiff.github.io/epbc-tracker/r/2026-10744</link>
+      <guid isPermaLink="false">urn:epbc-tracker:added:2026/10744:2026-12-17</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Reference 2026/10744 - Jurisdiction: QLD - Category: Mining - Type: Referral (S68) - Status: Awaiting Delegate Decision</description>
+    </item>
+    <item>
+      <title>New referral: Sunday Creek to Bowder Creek, Upgrade Bridges and Wide Centre Line Treatment</title>
+      <link>https://pubdiff.github.io/epbc-tracker/r/2026-10748</link>
+      <guid isPermaLink="false">urn:epbc-tracker:added:2026/10748:2026-12-17</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Reference 2026/10748 - Jurisdiction: QLD - Category: Transport - Land - Type: Referral (S68) - Status: Awaiting Delegate Decision</description>
+    </item>
+    <item>
+      <title>New referral: EPBC ACT – DUE DILIGENCE ASSESSMENT   CAIRNS VILLA AND LEISURE PARK Lot 20SP262379.</title>
+      <link>https://pubdiff.github.io/epbc-tracker/r/2026-10756</link>
+      <guid isPermaLink="false">urn:epbc-tracker:added:2026/10756:2026-12-17</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Reference 2026/10756 - Jurisdiction: QLD - Category: Commercial Development - Type: Referral (S68) - Status: Awaiting Delegate Decision</description>
+    </item>
+    <item>
+      <title>New referral: Stormwater Management and Rehabilitation at Lake Apex Park</title>
+      <link>https://pubdiff.github.io/epbc-tracker/r/2026-10790</link>
+      <guid isPermaLink="false">urn:epbc-tracker:added:2026/10790:2026-12-17</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Reference 2026/10790 - Jurisdiction: QLD - Category: Tourism and Recreation - Type: Referral (S68) - Status: Referral Decision - Open for Public Comment</description>
+    </item>
     <item>
       <title>New referral: North Pine Dam Improvement Project – Concrete Dam, Primary Spillway and Auxiliary Spillway Package</title>
       <link>https://pubdiff.github.io/epbc-tracker/r/2026-10720</link>
@@ -133,69 +238,6 @@
       <guid isPermaLink="false">urn:epbc-tracker:added:2026/10653:2026-11-12</guid>
       <pubDate>Thu, 12 Nov 2026 00:00:00 GMT</pubDate>
       <description>Reference 2026/10653 - Jurisdiction: QLD - Category: Transport - Land - Type: Referral (S68) - Status: Referral Decision - Open for Public Comment</description>
-    </item>
-    <item>
-      <title>New referral: Sunrise Bauxite Project</title>
-      <link>https://pubdiff.github.io/epbc-tracker/r/2026-10659</link>
-      <guid isPermaLink="false">urn:epbc-tracker:added:2026/10659:2026-11-12</guid>
-      <pubDate>Thu, 12 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Reference 2026/10659 - Jurisdiction: QLD - Category: Mining - Type: Referral (S68) - Status: Awaiting Delegate Decision</description>
-    </item>
-    <item>
-      <title>New referral: Suncoast Beach Drive and South Coolum Road Extensions</title>
-      <link>https://pubdiff.github.io/epbc-tracker/r/2026-10663</link>
-      <guid isPermaLink="false">urn:epbc-tracker:added:2026/10663:2026-11-12</guid>
-      <pubDate>Thu, 12 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Reference 2026/10663 - Jurisdiction: QLD - Category: Transport - Land - Type: Referral (S68) - Status: Assessment Commenced</description>
-    </item>
-    <item>
-      <title>New referral: Western Downs Digital Park</title>
-      <link>https://pubdiff.github.io/epbc-tracker/r/2026-10667</link>
-      <guid isPermaLink="false">urn:epbc-tracker:added:2026/10667:2026-11-12</guid>
-      <pubDate>Thu, 12 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Reference 2026/10667 - Jurisdiction: QLD - Category: Telecommunications - Type: Referral (S68) - Status: Awaiting Delegate Decision</description>
-    </item>
-    <item>
-      <title>New referral: 101 Jackson Court Residential Development Project</title>
-      <link>https://pubdiff.github.io/epbc-tracker/r/2026-10671</link>
-      <guid isPermaLink="false">urn:epbc-tracker:added:2026/10671:2026-11-12</guid>
-      <pubDate>Thu, 12 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Reference 2026/10671 - Jurisdiction: QLD - Category: Residential Development - Type: Referral (S68) - Status: Awaiting Delegate Decision</description>
-    </item>
-    <item>
-      <title>New referral: Yarrabee Coal Mine Project</title>
-      <link>https://pubdiff.github.io/epbc-tracker/r/2026-10672</link>
-      <guid isPermaLink="false">urn:epbc-tracker:added:2026/10672:2026-11-12</guid>
-      <pubDate>Thu, 12 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Reference 2026/10672 - Jurisdiction: QLD - Category: Mining - Type: Referral (S68) - Status: Referral Decision - Open for Public Comment</description>
-    </item>
-    <item>
-      <title>New referral: Gold Coast Oceanway Project</title>
-      <link>https://pubdiff.github.io/epbc-tracker/r/2026-10673</link>
-      <guid isPermaLink="false">urn:epbc-tracker:added:2026/10673:2026-11-12</guid>
-      <pubDate>Thu, 12 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Reference 2026/10673 - Jurisdiction: QLD - Category: Tourism and Recreation - Type: Referral (S68) - Status: Referral Decision - Open for Public Comment</description>
-    </item>
-    <item>
-      <title>New referral: Residential Development Project</title>
-      <link>https://pubdiff.github.io/epbc-tracker/r/2026-10680</link>
-      <guid isPermaLink="false">urn:epbc-tracker:added:2026/10680:2026-11-12</guid>
-      <pubDate>Thu, 12 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Reference 2026/10680 - Jurisdiction: QLD - Category: Residential Development - Type: Referral (S68) - Status: Referral Decision - Open for Public Comment</description>
-    </item>
-    <item>
-      <title>New referral: Foxleigh Coal Mine – Roper Creek Extension Project</title>
-      <link>https://pubdiff.github.io/epbc-tracker/r/2026-10683</link>
-      <guid isPermaLink="false">urn:epbc-tracker:added:2026/10683:2026-11-12</guid>
-      <pubDate>Thu, 12 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Reference 2026/10683 - Jurisdiction: QLD - Category: Mining - Type: Referral (S68) - Status: Awaiting Delegate Decision</description>
-    </item>
-    <item>
-      <title>New referral: Foxleigh Mine Extension - Pipeline Pit Expansion</title>
-      <link>https://pubdiff.github.io/epbc-tracker/r/2026-10690</link>
-      <guid isPermaLink="false">urn:epbc-tracker:added:2026/10690:2026-11-12</guid>
-      <pubDate>Thu, 12 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Reference 2026/10690 - Jurisdiction: QLD - Category: Mining - Type: Referral (S68) - Status: Referral Decision - Open for Public Comment</description>
     </item>
   </channel>
 </rss>

@@ -6,8 +6,50 @@
     <atom:link href="https://pubdiff.github.io/epbc-tracker/feed/mining.xml" rel="self" type="application/rss+xml" />
     <description>EPBC Act referral changes in the Mining category.</description>
     <language>en-au</language>
-    <lastBuildDate>Thu, 10 Dec 2026 08:46:20 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 01:21:30 GMT</lastBuildDate>
     <copyright>EPBC referrals data © Commonwealth of Australia (DCCEEW). Feed CC-BY-4.0 pubdiff.</copyright>
+    <item>
+      <title>New referral: Image Flat Quarry Expansion Project</title>
+      <link>https://pubdiff.github.io/epbc-tracker/r/2026-10715</link>
+      <guid isPermaLink="false">urn:epbc-tracker:added:2026/10715:2026-12-17</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Reference 2026/10715 - Jurisdiction: QLD - Category: Mining - Type: Referral (S68) - Status: Awaiting Delegate Decision</description>
+    </item>
+    <item>
+      <title>New referral: Moolarben Coal Complex – Stage 2 Optimisation Modification</title>
+      <link>https://pubdiff.github.io/epbc-tracker/r/2026-10733</link>
+      <guid isPermaLink="false">urn:epbc-tracker:added:2026/10733:2026-12-17</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Reference 2026/10733 - Jurisdiction: NSW - Category: Mining - Type: Referral (S68) - Status: Awaiting Delegate Decision</description>
+    </item>
+    <item>
+      <title>New referral: Samphire Uranium Project – in-situ recovery uranium mine, processing plant and associated infrastructure</title>
+      <link>https://pubdiff.github.io/epbc-tracker/r/2026-10741</link>
+      <guid isPermaLink="false">urn:epbc-tracker:added:2026/10741:2026-12-17</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Reference 2026/10741 - Jurisdiction: SA - Category: Mining - Type: Referral (S68) - Status: Awaiting Delegate Decision</description>
+    </item>
+    <item>
+      <title>New referral: Blue Rock Quarry Expansion Project</title>
+      <link>https://pubdiff.github.io/epbc-tracker/r/2026-10744</link>
+      <guid isPermaLink="false">urn:epbc-tracker:added:2026/10744:2026-12-17</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Reference 2026/10744 - Jurisdiction: QLD - Category: Mining - Type: Referral (S68) - Status: Awaiting Delegate Decision</description>
+    </item>
+    <item>
+      <title>New referral: Clearing of rehabilitated vegetation for Jandabup Sand Quarry extension</title>
+      <link>https://pubdiff.github.io/epbc-tracker/r/2026-10746</link>
+      <guid isPermaLink="false">urn:epbc-tracker:added:2026/10746:2026-12-17</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Reference 2026/10746 - Jurisdiction: WA - Category: Mining - Type: Referral (S68) - Status: Awaiting Delegate Decision</description>
+    </item>
+    <item>
+      <title>New referral: Abydos Mine Rehabilitation and Closure Phase</title>
+      <link>https://pubdiff.github.io/epbc-tracker/r/2026-10787</link>
+      <guid isPermaLink="false">urn:epbc-tracker:added:2026/10787:2026-12-17</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Reference 2026/10787 - Jurisdiction: WA - Category: Mining - Type: Referral (S68) - Status: Referral Decision - Open for Public Comment</description>
+    </item>
     <item>
       <title>New referral: Walford Creek Project</title>
       <link>https://pubdiff.github.io/epbc-tracker/r/2026-10778</link>
@@ -77,55 +119,6 @@
       <guid isPermaLink="false">urn:epbc-tracker:added:2026/10642:2026-11-12</guid>
       <pubDate>Thu, 12 Nov 2026 00:00:00 GMT</pubDate>
       <description>Reference 2026/10642 - Jurisdiction: QLD - Category: Mining - Type: Referral (S68) - Status: Assessment Commenced</description>
-    </item>
-    <item>
-      <title>New referral: Montrose Quarry Extension</title>
-      <link>https://pubdiff.github.io/epbc-tracker/r/2026-10656</link>
-      <guid isPermaLink="false">urn:epbc-tracker:added:2026/10656:2026-11-12</guid>
-      <pubDate>Thu, 12 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Reference 2026/10656 - Jurisdiction: VIC - Category: Mining - Type: Referral (S68) - Status: Awaiting Delegate Decision</description>
-    </item>
-    <item>
-      <title>New referral: Honeymoon Mine Extension</title>
-      <link>https://pubdiff.github.io/epbc-tracker/r/2026-10657</link>
-      <guid isPermaLink="false">urn:epbc-tracker:added:2026/10657:2026-11-12</guid>
-      <pubDate>Thu, 12 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Reference 2026/10657 - Jurisdiction: SA - Category: Mining - Type: Referral (S68) - Status: Awaiting Delegate Decision</description>
-    </item>
-    <item>
-      <title>New referral: Sunrise Bauxite Project</title>
-      <link>https://pubdiff.github.io/epbc-tracker/r/2026-10659</link>
-      <guid isPermaLink="false">urn:epbc-tracker:added:2026/10659:2026-11-12</guid>
-      <pubDate>Thu, 12 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Reference 2026/10659 - Jurisdiction: QLD - Category: Mining - Type: Referral (S68) - Status: Awaiting Delegate Decision</description>
-    </item>
-    <item>
-      <title>New referral: Metropolitan Continuation Project</title>
-      <link>https://pubdiff.github.io/epbc-tracker/r/2026-10665</link>
-      <guid isPermaLink="false">urn:epbc-tracker:added:2026/10665:2026-11-12</guid>
-      <pubDate>Thu, 12 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Reference 2026/10665 - Jurisdiction: NSW - Category: Mining - Type: Referral (S68) - Status: Awaiting additional information</description>
-    </item>
-    <item>
-      <title>New referral: Yarrabee Coal Mine Project</title>
-      <link>https://pubdiff.github.io/epbc-tracker/r/2026-10672</link>
-      <guid isPermaLink="false">urn:epbc-tracker:added:2026/10672:2026-11-12</guid>
-      <pubDate>Thu, 12 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Reference 2026/10672 - Jurisdiction: QLD - Category: Mining - Type: Referral (S68) - Status: Referral Decision - Open for Public Comment</description>
-    </item>
-    <item>
-      <title>New referral: Foxleigh Coal Mine – Roper Creek Extension Project</title>
-      <link>https://pubdiff.github.io/epbc-tracker/r/2026-10683</link>
-      <guid isPermaLink="false">urn:epbc-tracker:added:2026/10683:2026-11-12</guid>
-      <pubDate>Thu, 12 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Reference 2026/10683 - Jurisdiction: QLD - Category: Mining - Type: Referral (S68) - Status: Awaiting Delegate Decision</description>
-    </item>
-    <item>
-      <title>New referral: Foxleigh Mine Extension - Pipeline Pit Expansion</title>
-      <link>https://pubdiff.github.io/epbc-tracker/r/2026-10690</link>
-      <guid isPermaLink="false">urn:epbc-tracker:added:2026/10690:2026-11-12</guid>
-      <pubDate>Thu, 12 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Reference 2026/10690 - Jurisdiction: QLD - Category: Mining - Type: Referral (S68) - Status: Referral Decision - Open for Public Comment</description>
     </item>
   </channel>
 </rss>

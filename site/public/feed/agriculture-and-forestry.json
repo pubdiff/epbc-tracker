@@ -5,5 +5,19 @@
   "feed_url": "https://pubdiff.github.io/epbc-tracker/feed/agriculture-and-forestry.json",
   "description": "EPBC Act referral changes in the Agriculture and Forestry category.",
   "language": "en-AU",
-  "items": []
+  "items": [
+    {
+      "id": "urn:epbc-tracker:added:2026/10727:2026-12-17",
+      "url": "https://pubdiff.github.io/epbc-tracker/r/2026-10727",
+      "title": "New referral: Mardie A - Mesquite Eradication and Pastoral Rehabilitation",
+      "content_text": "Reference 2026/10727 - Jurisdiction: WA - Category: Agriculture and Forestry - Type: Referral (S68) - Status: Awaiting Delegate Decision",
+      "content_html": "<p>Reference 2026/10727 - Jurisdiction: WA - Category: Agriculture and Forestry - Type: Referral (S68) - Status: Awaiting Delegate Decision</p>",
+      "date_published": "2026-12-17T00:00:00Z",
+      "tags": [
+        "added",
+        "WA",
+        "Agriculture and Forestry"
+      ]
+    }
+  ]
 }

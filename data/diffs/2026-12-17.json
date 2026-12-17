@@ -1,0 +1,583 @@
+{
+  "runId": "2026-12-17",
+  "added": [
+    {
+      "referenceNumber": "2026/10713",
+      "proposalId": 10713,
+      "name": "Belyando Energy",
+      "jurisdiction": "QLD",
+      "decision": null,
+      "determination": null,
+      "status": "Awaiting Delegate Decision",
+      "stage": "Referral Decision",
+      "referralType": "Referral (S68)",
+      "year": 2026,
+      "category": "Energy Generation and Supply (renewable)",
+      "portalUrl": "http://epbcnotices.environment.gov.au/referralslist",
+      "crmId": "34a5dfed-9dd8-f111-a05b-00224810a980"
+    },
+    {
+      "referenceNumber": "2026/10714",
+      "proposalId": 10714,
+      "name": "Liddell South Precinct Enabling Works",
+      "jurisdiction": "NSW",
+      "decision": null,
+      "determination": null,
+      "status": "Awaiting Delegate Decision",
+      "stage": "Referral Decision",
+      "referralType": "Referral (S68)",
+      "year": 2026,
+      "category": "Energy Generation and Supply (non-renewable)",
+      "portalUrl": "http://epbcnotices.environment.gov.au/referralslist",
+      "crmId": "a192368f-c5d8-f111-a05b-00224810ab5c"
+    },
+    {
+      "referenceNumber": "2026/10715",
+      "proposalId": 10715,
+      "name": "Image Flat Quarry Expansion Project",
+      "jurisdiction": "QLD",
+      "decision": null,
+      "determination": null,
+      "status": "Awaiting Delegate Decision",
+      "stage": "Referral Decision",
+      "referralType": "Referral (S68)",
+      "year": 2026,
+      "category": "Mining",
+      "portalUrl": "http://epbcnotices.environment.gov.au/referralslist",
+      "crmId": "cefab3bb-d1d8-f111-a05b-7ced8da2bef5"
+    },
+    {
+      "referenceNumber": "2026/10717",
+      "proposalId": 10717,
+      "name": "Livingstone Solar Farm and BESS",
+      "jurisdiction": "NSW",
+      "decision": null,
+      "determination": null,
+      "status": "Awaiting Delegate Decision",
+      "stage": "Referral Decision",
+      "referralType": "Referral (S68)",
+      "year": 2026,
+      "category": "Energy Generation and Supply (renewable)",
+      "portalUrl": "http://epbcnotices.environment.gov.au/referralslist",
+      "crmId": "a8c227d7-92d9-f111-a05b-002248945673"
+    },
+    {
+      "referenceNumber": "2026/10721",
+      "proposalId": 10721,
+      "name": "Goonumbla Solar Farm - Addition of Battery Energy Storage System",
+      "jurisdiction": "NSW",
+      "decision": null,
+      "determination": null,
+      "status": "Awaiting Delegate Decision",
+      "stage": "Referral Decision",
+      "referralType": "Referral (S68)",
+      "year": 2026,
+      "category": "Energy Generation and Supply (renewable)",
+      "portalUrl": "http://epbcnotices.environment.gov.au/referralslist",
+      "crmId": "3c1630b7-ecdb-f111-84e8-00224810ab5c"
+    },
+    {
+      "referenceNumber": "2026/10722",
+      "proposalId": 10722,
+      "name": "Development of adjoining Battery Energy Storage System to existing Kerang Solar Plant",
+      "jurisdiction": "VIC",
+      "decision": null,
+      "determination": null,
+      "status": "Awaiting Delegate Decision",
+      "stage": "Referral Decision",
+      "referralType": "Referral (S68)",
+      "year": 2026,
+      "category": "Energy Generation and Supply (renewable)",
+      "portalUrl": "http://epbcnotices.environment.gov.au/referralslist",
+      "crmId": "60d516ef-f9db-f111-84e8-7c1e5262cfda"
+    },
+    {
+      "referenceNumber": "2026/10723",
+      "proposalId": 10723,
+      "name": "The Kariyarra Water Scheme",
+      "jurisdiction": "WA",
+      "decision": null,
+      "determination": null,
+      "status": "Awaiting Delegate Decision",
+      "stage": "Referral Decision",
+      "referralType": "Referral (S68)",
+      "year": 2026,
+      "category": "Water Management and Use",
+      "portalUrl": "http://epbcnotices.environment.gov.au/referralslist",
+      "crmId": "c64fca7d-a0dc-f111-84e8-7ced8d33464b"
+    },
+    {
+      "referenceNumber": "2026/10724",
+      "proposalId": 10724,
+      "name": "South Ripley Urban Development Project",
+      "jurisdiction": "QLD",
+      "decision": null,
+      "determination": null,
+      "status": "Awaiting Delegate Decision",
+      "stage": "Referral Decision",
+      "referralType": "Referral (S68)",
+      "year": 2026,
+      "category": "Residential Development",
+      "portalUrl": "http://epbcnotices.environment.gov.au/referralslist",
+      "crmId": "86eabaae-cddc-f111-84e8-000d3ad19653"
+    },
+    {
+      "referenceNumber": "2026/10725",
+      "proposalId": 10725,
+      "name": "Residential Development Project",
+      "jurisdiction": "QLD",
+      "decision": null,
+      "determination": null,
+      "status": "Awaiting Delegate Decision",
+      "stage": "Referral Decision",
+      "referralType": "Referral (S68)",
+      "year": 2026,
+      "category": "Residential Development",
+      "portalUrl": "http://epbcnotices.environment.gov.au/referralslist",
+      "crmId": "3020dcb2-e8dc-f111-84e8-7ced8d33464b"
+    },
+    {
+      "referenceNumber": "2026/10727",
+      "proposalId": 10727,
+      "name": "Mardie A - Mesquite Eradication and Pastoral Rehabilitation",
+      "jurisdiction": "WA",
+      "decision": null,
+      "determination": null,
+      "status": "Awaiting Delegate Decision",
+      "stage": "Referral Decision",
+      "referralType": "Referral (S68)",
+      "year": 2026,
+      "category": "Agriculture and Forestry",
+      "portalUrl": "http://epbcnotices.environment.gov.au/referralslist",
+      "crmId": "9145e1ac-9edd-f111-84e8-00224810a980"
+    },
+    {
+      "referenceNumber": "2026/10731",
+      "proposalId": 10731,
+      "name": "128 Bryants Road, Ripley Residential Development",
+      "jurisdiction": "QLD",
+      "decision": null,
+      "determination": null,
+      "status": "Awaiting Delegate Decision",
+      "stage": "Referral Decision",
+      "referralType": "Referral (S68)",
+      "year": 2026,
+      "category": "Residential Development",
+      "portalUrl": "http://epbcnotices.environment.gov.au/referralslist",
+      "crmId": "7dc1de97-63de-f111-84e8-002248945673"
+    },
+    {
+      "referenceNumber": "2026/10732",
+      "proposalId": 10732,
+      "name": "Residential Development",
+      "jurisdiction": "QLD",
+      "decision": null,
+      "determination": null,
+      "status": "Awaiting Delegate Decision",
+      "stage": "Referral Decision",
+      "referralType": "Referral (S68)",
+      "year": 2026,
+      "category": "Residential Development",
+      "portalUrl": "http://epbcnotices.environment.gov.au/referralslist",
+      "crmId": "75346bfd-84de-f111-84e8-00224810a980"
+    },
+    {
+      "referenceNumber": "2026/10733",
+      "proposalId": 10733,
+      "name": "Moolarben Coal Complex – Stage 2 Optimisation Modification",
+      "jurisdiction": "NSW",
+      "decision": null,
+      "determination": null,
+      "status": "Awaiting Delegate Decision",
+      "stage": "Referral Decision",
+      "referralType": "Referral (S68)",
+      "year": 2026,
+      "category": "Mining",
+      "portalUrl": "http://epbcnotices.environment.gov.au/referralslist",
+      "crmId": "f2bb480a-ddde-f111-84e8-6045bde5a88f"
+    },
+    {
+      "referenceNumber": "2026/10735",
+      "proposalId": 10735,
+      "name": "Emergency translocation of red handfish from the wild into captivity during a marine heatwave.",
+      "jurisdiction": "TAS",
+      "decision": null,
+      "determination": null,
+      "status": "Awaiting Delegate Decision",
+      "stage": "Referral Decision",
+      "referralType": "Referral (S68)",
+      "year": 2026,
+      "category": "Natural Resources Management",
+      "portalUrl": "http://epbcnotices.environment.gov.au/referralslist",
+      "crmId": "67fc870c-03df-f111-84e8-00224810a2d3"
+    },
+    {
+      "referenceNumber": "2026/10736",
+      "proposalId": 10736,
+      "name": "North to East Australia Pipeline (Stage 2) - QLD Pipeline Section",
+      "jurisdiction": "QLD",
+      "decision": null,
+      "determination": null,
+      "status": "Awaiting Delegate Decision",
+      "stage": "Referral Decision",
+      "referralType": "Referral (S68)",
+      "year": 2026,
+      "category": "Energy Generation and Supply (non-renewable)",
+      "portalUrl": "http://epbcnotices.environment.gov.au/referralslist",
+      "crmId": "cbbfc3d0-3cdf-f111-84e8-7c1e5262cfda"
+    },
+    {
+      "referenceNumber": "2026/10737",
+      "proposalId": 10737,
+      "name": "Elimbah Residential Development Project",
+      "jurisdiction": "QLD",
+      "decision": null,
+      "determination": null,
+      "status": "Awaiting Delegate Decision",
+      "stage": "Referral Decision",
+      "referralType": "Referral (S68)",
+      "year": 2026,
+      "category": "Residential Development",
+      "portalUrl": "http://epbcnotices.environment.gov.au/referralslist",
+      "crmId": "f5936ce9-39e1-f111-84e8-002248945673"
+    },
+    {
+      "referenceNumber": "2026/10738",
+      "proposalId": 10738,
+      "name": "Vedanta Precinct Development",
+      "jurisdiction": "QLD",
+      "decision": null,
+      "determination": null,
+      "status": "Awaiting Delegate Decision",
+      "stage": "Referral Decision",
+      "referralType": "Referral (S68)",
+      "year": 2026,
+      "category": "Residential Development",
+      "portalUrl": "http://epbcnotices.environment.gov.au/referralslist",
+      "crmId": "6772fb6e-49e1-f111-84e8-6045bde5a88f"
+    },
+    {
+      "referenceNumber": "2026/10739",
+      "proposalId": 10739,
+      "name": "Renewable Energy Facility Solar Farm and Battery Energy Storage System",
+      "jurisdiction": "QLD",
+      "decision": null,
+      "determination": null,
+      "status": "Awaiting Delegate Decision",
+      "stage": "Referral Decision",
+      "referralType": "Referral (S68)",
+      "year": 2026,
+      "category": "Energy Generation and Supply (renewable)",
+      "portalUrl": "http://epbcnotices.environment.gov.au/referralslist",
+      "crmId": "a68a3ac4-50e1-f111-84e8-00224810ab5c"
+    },
+    {
+      "referenceNumber": "2026/10741",
+      "proposalId": 10741,
+      "name": "Samphire Uranium Project – in-situ recovery uranium mine, processing plant and associated infrastructure",
+      "jurisdiction": "SA",
+      "decision": null,
+      "determination": null,
+      "status": "Awaiting Delegate Decision",
+      "stage": "Referral Decision",
+      "referralType": "Referral (S68)",
+      "year": 2026,
+      "category": "Mining",
+      "portalUrl": "http://epbcnotices.environment.gov.au/referralslist",
+      "crmId": "c1d3a043-9ae1-f111-84e8-00224810ab5c"
+    },
+    {
+      "referenceNumber": "2026/10742",
+      "proposalId": 10742,
+      "name": "Residential Development",
+      "jurisdiction": "QLD",
+      "decision": null,
+      "determination": null,
+      "status": "Awaiting Delegate Decision",
+      "stage": "Referral Decision",
+      "referralType": "Referral (S68)",
+      "year": 2026,
+      "category": "Residential Development",
+      "portalUrl": "http://epbcnotices.environment.gov.au/referralslist",
+      "crmId": "430a1b05-1de2-f111-84e8-00224810a980"
+    },
+    {
+      "referenceNumber": "2026/10744",
+      "proposalId": 10744,
+      "name": "Blue Rock Quarry Expansion Project",
+      "jurisdiction": "QLD",
+      "decision": null,
+      "determination": null,
+      "status": "Awaiting Delegate Decision",
+      "stage": "Referral Decision",
+      "referralType": "Referral (S68)",
+      "year": 2026,
+      "category": "Mining",
+      "portalUrl": "http://epbcnotices.environment.gov.au/referralslist",
+      "crmId": "500209bf-3ae2-f111-84e8-002248945673"
+    },
+    {
+      "referenceNumber": "2026/10746",
+      "proposalId": 10746,
+      "name": "Clearing of rehabilitated vegetation for Jandabup Sand Quarry extension",
+      "jurisdiction": "WA",
+      "decision": null,
+      "determination": null,
+      "status": "Awaiting Delegate Decision",
+      "stage": "Referral Decision",
+      "referralType": "Referral (S68)",
+      "year": 2026,
+      "category": "Mining",
+      "portalUrl": "http://epbcnotices.environment.gov.au/referralslist",
+      "crmId": "8e7f4447-bfe3-f111-84e8-7c1e528a6e56"
+    },
+    {
+      "referenceNumber": "2026/10747",
+      "proposalId": 10747,
+      "name": "Kings Hill Development Precinct 6 and 7",
+      "jurisdiction": "NSW",
+      "decision": null,
+      "determination": null,
+      "status": "Awaiting Delegate Decision",
+      "stage": "Referral Decision",
+      "referralType": "Referral (S68)",
+      "year": 2026,
+      "category": "Residential Development",
+      "portalUrl": "http://epbcnotices.environment.gov.au/referralslist",
+      "crmId": "4331dcb4-95e4-f111-84e8-002248945673"
+    },
+    {
+      "referenceNumber": "2026/10748",
+      "proposalId": 10748,
+      "name": "Sunday Creek to Bowder Creek, Upgrade Bridges and Wide Centre Line Treatment",
+      "jurisdiction": "QLD",
+      "decision": null,
+      "determination": null,
+      "status": "Awaiting Delegate Decision",
+      "stage": "Referral Decision",
+      "referralType": "Referral (S68)",
+      "year": 2026,
+      "category": "Transport - Land",
+      "portalUrl": "http://epbcnotices.environment.gov.au/referralslist",
+      "crmId": "1a4d8fd1-cae6-f111-84e7-6045bde65ffb"
+    },
+    {
+      "referenceNumber": "2026/10756",
+      "proposalId": 10756,
+      "name": "EPBC ACT – DUE DILIGENCE ASSESSMENT   CAIRNS VILLA AND LEISURE PARK Lot 20SP262379.",
+      "jurisdiction": "QLD",
+      "decision": null,
+      "determination": null,
+      "status": "Awaiting Delegate Decision",
+      "stage": "Referral Decision",
+      "referralType": "Referral (S68)",
+      "year": 2026,
+      "category": "Commercial Development",
+      "portalUrl": "http://epbcnotices.environment.gov.au/referralslist",
+      "crmId": "8dc0eeec-9de7-f111-84e9-7c1e528a6e56"
+    },
+    {
+      "referenceNumber": "2026/10760",
+      "proposalId": 10760,
+      "name": "Canberra Aquatic Centre",
+      "jurisdiction": "ACT",
+      "decision": null,
+      "determination": null,
+      "status": "Awaiting Delegate Decision",
+      "stage": "Referral Decision",
+      "referralType": "Referral (S68)",
+      "year": 2026,
+      "category": "Tourism and Recreation",
+      "portalUrl": "http://epbcnotices.environment.gov.au/referralslist",
+      "crmId": "b8916adb-57e8-f111-84e9-00224810a2d3"
+    },
+    {
+      "referenceNumber": "2026/10762",
+      "proposalId": 10762,
+      "name": "Cleve Wind Farm",
+      "jurisdiction": "SA",
+      "decision": null,
+      "determination": null,
+      "status": "Awaiting Delegate Decision",
+      "stage": "Referral Decision",
+      "referralType": "Referral (S68)",
+      "year": 2026,
+      "category": "Energy Generation and Supply (renewable)",
+      "portalUrl": "http://epbcnotices.environment.gov.au/referralslist",
+      "crmId": "d50f31e0-84e8-f111-84e7-6045bde5a88f"
+    },
+    {
+      "referenceNumber": "2026/10782",
+      "proposalId": 10782,
+      "name": "Yanchep City Centre Development - Proposed Lots 2 and 3",
+      "jurisdiction": "WA",
+      "decision": null,
+      "determination": null,
+      "status": "Referral Decision - Open for Public Comment",
+      "stage": "Referral Decision",
+      "referralType": "Referral (S68)",
+      "year": 2026,
+      "category": "Residential Development",
+      "portalUrl": "http://epbcnotices.environment.gov.au/referralslist",
+      "crmId": "e272c24c-36ea-f111-84e9-002248945673"
+    },
+    {
+      "referenceNumber": "2026/10787",
+      "proposalId": 10787,
+      "name": "Abydos Mine Rehabilitation and Closure Phase",
+      "jurisdiction": "WA",
+      "decision": null,
+      "determination": null,
+      "status": "Referral Decision - Open for Public Comment",
+      "stage": "Referral Decision",
+      "referralType": "Referral (S68)",
+      "year": 2026,
+      "category": "Mining",
+      "portalUrl": "http://epbcnotices.environment.gov.au/referralslist",
+      "crmId": "f61ec4b3-72ec-f111-84e7-7c1e5262cfda"
+    },
+    {
+      "referenceNumber": "2026/10790",
+      "proposalId": 10790,
+      "name": "Stormwater Management and Rehabilitation at Lake Apex Park",
+      "jurisdiction": "QLD",
+      "decision": null,
+      "determination": null,
+      "status": "Referral Decision - Open for Public Comment",
+      "stage": "Referral Decision",
+      "referralType": "Referral (S68)",
+      "year": 2026,
+      "category": "Tourism and Recreation",
+      "portalUrl": "http://epbcnotices.environment.gov.au/referralslist",
+      "crmId": "0c09fbd3-89ec-f111-84e9-7c1e528a6e56"
+    }
+  ],
+  "changed": [
+    {
+      "referenceNumber": "2009/4905",
+      "from": {
+        "decision": "Controlled Action",
+        "determination": "CA",
+        "status": "Approval Decision Made"
+      },
+      "to": {
+        "decision": null,
+        "determination": null,
+        "status": "Condition variation being considered"
+      }
+    },
+    {
+      "referenceNumber": "2010/5782",
+      "from": {
+        "decision": "Controlled Action",
+        "determination": "CA",
+        "status": "Approval Decision Made"
+      },
+      "to": {
+        "decision": null,
+        "determination": null,
+        "status": "Approval Decision made"
+      }
+    },
+    {
+      "referenceNumber": "2012/6378",
+      "from": {
+        "decision": "Controlled Action",
+        "determination": "CA",
+        "status": "Approval Decision Made"
+      },
+      "to": {
+        "decision": null,
+        "determination": null,
+        "status": "Approval Decision made"
+      }
+    },
+    {
+      "referenceNumber": "2017/8112",
+      "from": {
+        "decision": "Controlled Action",
+        "determination": "CA",
+        "status": "Approval Decision Made"
+      },
+      "to": {
+        "decision": null,
+        "determination": null,
+        "status": "Approval Decision made"
+      }
+    },
+    {
+      "referenceNumber": "2021/8968",
+      "from": {
+        "decision": "Controlled Action",
+        "determination": "CA",
+        "status": "S132 - Awaiting Information",
+        "stage": "Proposed Decision"
+      },
+      "to": {
+        "decision": null,
+        "determination": null,
+        "status": "Condition variation being considered",
+        "stage": "Post-Approval"
+      }
+    },
+    {
+      "referenceNumber": "2022/09364",
+      "from": {
+        "status": "Assessment Approach Determined",
+        "stage": "Assessment"
+      },
+      "to": {
+        "status": "Considering Final Decision",
+        "stage": "Approval"
+      }
+    },
+    {
+      "referenceNumber": "2022/09403",
+      "from": {
+        "status": "Referral Published"
+      },
+      "to": {
+        "status": "Awaiting additional information"
+      }
+    },
+    {
+      "referenceNumber": "2022/09423",
+      "from": {
+        "status": "Assessment Approach Determined",
+        "stage": "Assessment"
+      },
+      "to": {
+        "status": "Approval Decision made",
+        "stage": "Post-Approval"
+      }
+    },
+    {
+      "referenceNumber": "2023/09733",
+      "from": {
+        "status": "Assessment Approach Determined",
+        "stage": "Assessment"
+      },
+      "to": {
+        "status": "Approval Decision made",
+        "stage": "Post-Approval"
+      }
+    },
+    {
+      "referenceNumber": "2023/09752",
+      "from": {
+        "status": "Assessment Approach Determined"
+      },
+      "to": {
+        "status": "Direction to Publish Draft Public Environment Report Issued"
+      }
+    }
+  ],
+  "removed": [],
+  "stats": {
+    "totalCurrent": 8130,
+    "totalPrevious": 8100,
+    "addedCount": 30,
+    "changedCount": 10,
+    "removedCount": 0
+  }
+}

@@ -7,6 +7,19 @@
   "language": "en-AU",
   "items": [
     {
+      "id": "urn:epbc-tracker:added:2026/10722:2026-12-17",
+      "url": "https://pubdiff.github.io/epbc-tracker/r/2026-10722",
+      "title": "New referral: Development of adjoining Battery Energy Storage System to existing Kerang Solar Plant",
+      "content_text": "Reference 2026/10722 - Jurisdiction: VIC - Category: Energy Generation and Supply (renewable) - Type: Referral (S68) - Status: Awaiting Delegate Decision",
+      "content_html": "<p>Reference 2026/10722 - Jurisdiction: VIC - Category: Energy Generation and Supply (renewable) - Type: Referral (S68) - Status: Awaiting Delegate Decision</p>",
+      "date_published": "2026-12-17T00:00:00Z",
+      "tags": [
+        "added",
+        "VIC",
+        "Energy Generation and Supply (renewable)"
+      ]
+    },
+    {
       "id": "urn:epbc-tracker:added:2025/10184:2026-11-12",
       "url": "https://pubdiff.github.io/epbc-tracker/r/2025-10184",
       "title": "New referral: Point Cook Industrial and Commercial subdivision",
@@ -90,97 +103,6 @@
       "title": "New referral: Macorna Wind Farm",
       "content_text": "Reference 2026/10643 - Jurisdiction: VIC - Category: Energy Generation and Supply (renewable) - Type: Referral (S68) - Status: Assessment Approach Determined",
       "content_html": "<p>Reference 2026/10643 - Jurisdiction: VIC - Category: Energy Generation and Supply (renewable) - Type: Referral (S68) - Status: Assessment Approach Determined</p>",
-      "date_published": "2026-11-12T00:00:00Z",
-      "tags": [
-        "added",
-        "VIC",
-        "Energy Generation and Supply (renewable)"
-      ]
-    },
-    {
-      "id": "urn:epbc-tracker:added:2026/10655:2026-11-12",
-      "url": "https://pubdiff.github.io/epbc-tracker/r/2026-10655",
-      "title": "New referral: In-situ cement additive trial",
-      "content_text": "Reference 2026/10655 - Jurisdiction: VIC - Category: Science and Research - Type: Referral (S68) - Status: Referral Decision Made",
-      "content_html": "<p>Reference 2026/10655 - Jurisdiction: VIC - Category: Science and Research - Type: Referral (S68) - Status: Referral Decision Made</p>",
-      "date_published": "2026-11-12T00:00:00Z",
-      "tags": [
-        "added",
-        "VIC",
-        "Science and Research"
-      ]
-    },
-    {
-      "id": "urn:epbc-tracker:added:2026/10656:2026-11-12",
-      "url": "https://pubdiff.github.io/epbc-tracker/r/2026-10656",
-      "title": "New referral: Montrose Quarry Extension",
-      "content_text": "Reference 2026/10656 - Jurisdiction: VIC - Category: Mining - Type: Referral (S68) - Status: Awaiting Delegate Decision",
-      "content_html": "<p>Reference 2026/10656 - Jurisdiction: VIC - Category: Mining - Type: Referral (S68) - Status: Awaiting Delegate Decision</p>",
-      "date_published": "2026-11-12T00:00:00Z",
-      "tags": [
-        "added",
-        "VIC",
-        "Mining"
-      ]
-    },
-    {
-      "id": "urn:epbc-tracker:added:2026/10658:2026-11-12",
-      "url": "https://pubdiff.github.io/epbc-tracker/r/2026-10658",
-      "title": "New referral: Darnum Battery Energy Storage System",
-      "content_text": "Reference 2026/10658 - Jurisdiction: VIC - Category: Energy Generation and Supply (renewable) - Type: Referral (S68) - Status: Awaiting Delegate Decision",
-      "content_html": "<p>Reference 2026/10658 - Jurisdiction: VIC - Category: Energy Generation and Supply (renewable) - Type: Referral (S68) - Status: Awaiting Delegate Decision</p>",
-      "date_published": "2026-11-12T00:00:00Z",
-      "tags": [
-        "added",
-        "VIC",
-        "Energy Generation and Supply (renewable)"
-      ]
-    },
-    {
-      "id": "urn:epbc-tracker:added:2026/10668:2026-11-12",
-      "url": "https://pubdiff.github.io/epbc-tracker/r/2026-10668",
-      "title": "New referral: Proposed commercial construction of a data centre",
-      "content_text": "Reference 2026/10668 - Jurisdiction: VIC - Category: Commercial Development - Type: Referral (S68) - Status: Awaiting Delegate Decision",
-      "content_html": "<p>Reference 2026/10668 - Jurisdiction: VIC - Category: Commercial Development - Type: Referral (S68) - Status: Awaiting Delegate Decision</p>",
-      "date_published": "2026-11-12T00:00:00Z",
-      "tags": [
-        "added",
-        "VIC",
-        "Commercial Development"
-      ]
-    },
-    {
-      "id": "urn:epbc-tracker:added:2026/10670:2026-11-12",
-      "url": "https://pubdiff.github.io/epbc-tracker/r/2026-10670",
-      "title": "New referral: Construction of a mixed use retail and residential development.",
-      "content_text": "Reference 2026/10670 - Jurisdiction: VIC - Category: Residential Development - Type: Referral (S68) - Status: Awaiting Delegate Decision",
-      "content_html": "<p>Reference 2026/10670 - Jurisdiction: VIC - Category: Residential Development - Type: Referral (S68) - Status: Awaiting Delegate Decision</p>",
-      "date_published": "2026-11-12T00:00:00Z",
-      "tags": [
-        "added",
-        "VIC",
-        "Residential Development"
-      ]
-    },
-    {
-      "id": "urn:epbc-tracker:added:2026/10674:2026-11-12",
-      "url": "https://pubdiff.github.io/epbc-tracker/r/2026-10674",
-      "title": "New referral: South East Leopold Growth Area – water infrastructure",
-      "content_text": "Reference 2026/10674 - Jurisdiction: VIC - Category: Residential Development - Type: Referral (S68) - Status: Awaiting Delegate Decision",
-      "content_html": "<p>Reference 2026/10674 - Jurisdiction: VIC - Category: Residential Development - Type: Referral (S68) - Status: Awaiting Delegate Decision</p>",
-      "date_published": "2026-11-12T00:00:00Z",
-      "tags": [
-        "added",
-        "VIC",
-        "Residential Development"
-      ]
-    },
-    {
-      "id": "urn:epbc-tracker:added:2026/10675:2026-11-12",
-      "url": "https://pubdiff.github.io/epbc-tracker/r/2026-10675",
-      "title": "New referral: Joel Joel Battery Energy Storage System Project",
-      "content_text": "Reference 2026/10675 - Jurisdiction: VIC - Category: Energy Generation and Supply (renewable) - Type: Referral (S68) - Status: Referral Decision - Open for Public Comment",
-      "content_html": "<p>Reference 2026/10675 - Jurisdiction: VIC - Category: Energy Generation and Supply (renewable) - Type: Referral (S68) - Status: Referral Decision - Open for Public Comment</p>",
       "date_published": "2026-11-12T00:00:00Z",
       "tags": [
         "added",

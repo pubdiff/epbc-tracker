@@ -6,8 +6,22 @@
     <atom:link href="https://pubdiff.github.io/epbc-tracker/feed/sa.xml" rel="self" type="application/rss+xml" />
     <description>EPBC Act referral changes where the primary jurisdiction is SA.</description>
     <language>en-au</language>
-    <lastBuildDate>Thu, 10 Dec 2026 08:46:20 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 01:21:30 GMT</lastBuildDate>
     <copyright>EPBC referrals data © Commonwealth of Australia (DCCEEW). Feed CC-BY-4.0 pubdiff.</copyright>
+    <item>
+      <title>New referral: Samphire Uranium Project – in-situ recovery uranium mine, processing plant and associated infrastructure</title>
+      <link>https://pubdiff.github.io/epbc-tracker/r/2026-10741</link>
+      <guid isPermaLink="false">urn:epbc-tracker:added:2026/10741:2026-12-17</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Reference 2026/10741 - Jurisdiction: SA - Category: Mining - Type: Referral (S68) - Status: Awaiting Delegate Decision</description>
+    </item>
+    <item>
+      <title>New referral: Cleve Wind Farm</title>
+      <link>https://pubdiff.github.io/epbc-tracker/r/2026-10762</link>
+      <guid isPermaLink="false">urn:epbc-tracker:added:2026/10762:2026-12-17</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Reference 2026/10762 - Jurisdiction: SA - Category: Energy Generation and Supply (renewable) - Type: Referral (S68) - Status: Awaiting Delegate Decision</description>
+    </item>
     <item>
       <title>New referral: Bundey Data Centre Campus</title>
       <link>https://pubdiff.github.io/epbc-tracker/r/2026-10605</link>
@@ -21,20 +35,6 @@
       <guid isPermaLink="false">urn:epbc-tracker:added:2026/10637:2026-11-12</guid>
       <pubDate>Thu, 12 Nov 2026 00:00:00 GMT</pubDate>
       <description>Reference 2026/10637 - Jurisdiction: SA - Category: Tourism and Recreation - Type: Referral (S68) - Status: Referral Decision Made</description>
-    </item>
-    <item>
-      <title>New referral: Honeymoon Mine Extension</title>
-      <link>https://pubdiff.github.io/epbc-tracker/r/2026-10657</link>
-      <guid isPermaLink="false">urn:epbc-tracker:added:2026/10657:2026-11-12</guid>
-      <pubDate>Thu, 12 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Reference 2026/10657 - Jurisdiction: SA - Category: Mining - Type: Referral (S68) - Status: Awaiting Delegate Decision</description>
-    </item>
-    <item>
-      <title>New referral: Mara Team Testing - Hotfix 51.4</title>
-      <link>https://pubdiff.github.io/epbc-tracker/r/2026-10682</link>
-      <guid isPermaLink="false">urn:epbc-tracker:added:2026/10682:2026-11-12</guid>
-      <pubDate>Thu, 12 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Reference 2026/10682 - Jurisdiction: SA - Category: Commercial Development - Type: Referral (S68) - Status: Cancelled</description>
     </item>
   </channel>
 </rss>

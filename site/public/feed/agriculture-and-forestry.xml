@@ -6,8 +6,14 @@
     <atom:link href="https://pubdiff.github.io/epbc-tracker/feed/agriculture-and-forestry.xml" rel="self" type="application/rss+xml" />
     <description>EPBC Act referral changes in the Agriculture and Forestry category.</description>
     <language>en-au</language>
-    <lastBuildDate>Thu, 10 Dec 2026 08:46:20 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 01:21:30 GMT</lastBuildDate>
     <copyright>EPBC referrals data © Commonwealth of Australia (DCCEEW). Feed CC-BY-4.0 pubdiff.</copyright>
-
+    <item>
+      <title>New referral: Mardie A - Mesquite Eradication and Pastoral Rehabilitation</title>
+      <link>https://pubdiff.github.io/epbc-tracker/r/2026-10727</link>
+      <guid isPermaLink="false">urn:epbc-tracker:added:2026/10727:2026-12-17</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Reference 2026/10727 - Jurisdiction: WA - Category: Agriculture and Forestry - Type: Referral (S68) - Status: Awaiting Delegate Decision</description>
+    </item>
   </channel>
 </rss>

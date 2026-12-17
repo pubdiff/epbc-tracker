@@ -7,6 +7,71 @@
   "language": "en-AU",
   "items": [
     {
+      "id": "urn:epbc-tracker:added:2026/10723:2026-12-17",
+      "url": "https://pubdiff.github.io/epbc-tracker/r/2026-10723",
+      "title": "New referral: The Kariyarra Water Scheme",
+      "content_text": "Reference 2026/10723 - Jurisdiction: WA - Category: Water Management and Use - Type: Referral (S68) - Status: Awaiting Delegate Decision",
+      "content_html": "<p>Reference 2026/10723 - Jurisdiction: WA - Category: Water Management and Use - Type: Referral (S68) - Status: Awaiting Delegate Decision</p>",
+      "date_published": "2026-12-17T00:00:00Z",
+      "tags": [
+        "added",
+        "WA",
+        "Water Management and Use"
+      ]
+    },
+    {
+      "id": "urn:epbc-tracker:added:2026/10727:2026-12-17",
+      "url": "https://pubdiff.github.io/epbc-tracker/r/2026-10727",
+      "title": "New referral: Mardie A - Mesquite Eradication and Pastoral Rehabilitation",
+      "content_text": "Reference 2026/10727 - Jurisdiction: WA - Category: Agriculture and Forestry - Type: Referral (S68) - Status: Awaiting Delegate Decision",
+      "content_html": "<p>Reference 2026/10727 - Jurisdiction: WA - Category: Agriculture and Forestry - Type: Referral (S68) - Status: Awaiting Delegate Decision</p>",
+      "date_published": "2026-12-17T00:00:00Z",
+      "tags": [
+        "added",
+        "WA",
+        "Agriculture and Forestry"
+      ]
+    },
+    {
+      "id": "urn:epbc-tracker:added:2026/10746:2026-12-17",
+      "url": "https://pubdiff.github.io/epbc-tracker/r/2026-10746",
+      "title": "New referral: Clearing of rehabilitated vegetation for Jandabup Sand Quarry extension",
+      "content_text": "Reference 2026/10746 - Jurisdiction: WA - Category: Mining - Type: Referral (S68) - Status: Awaiting Delegate Decision",
+      "content_html": "<p>Reference 2026/10746 - Jurisdiction: WA - Category: Mining - Type: Referral (S68) - Status: Awaiting Delegate Decision</p>",
+      "date_published": "2026-12-17T00:00:00Z",
+      "tags": [
+        "added",
+        "WA",
+        "Mining"
+      ]
+    },
+    {
+      "id": "urn:epbc-tracker:added:2026/10782:2026-12-17",
+      "url": "https://pubdiff.github.io/epbc-tracker/r/2026-10782",
+      "title": "New referral: Yanchep City Centre Development - Proposed Lots 2 and 3",
+      "content_text": "Reference 2026/10782 - Jurisdiction: WA - Category: Residential Development - Type: Referral (S68) - Status: Referral Decision - Open for Public Comment",
+      "content_html": "<p>Reference 2026/10782 - Jurisdiction: WA - Category: Residential Development - Type: Referral (S68) - Status: Referral Decision - Open for Public Comment</p>",
+      "date_published": "2026-12-17T00:00:00Z",
+      "tags": [
+        "added",
+        "WA",
+        "Residential Development"
+      ]
+    },
+    {
+      "id": "urn:epbc-tracker:added:2026/10787:2026-12-17",
+      "url": "https://pubdiff.github.io/epbc-tracker/r/2026-10787",
+      "title": "New referral: Abydos Mine Rehabilitation and Closure Phase",
+      "content_text": "Reference 2026/10787 - Jurisdiction: WA - Category: Mining - Type: Referral (S68) - Status: Referral Decision - Open for Public Comment",
+      "content_html": "<p>Reference 2026/10787 - Jurisdiction: WA - Category: Mining - Type: Referral (S68) - Status: Referral Decision - Open for Public Comment</p>",
+      "date_published": "2026-12-17T00:00:00Z",
+      "tags": [
+        "added",
+        "WA",
+        "Mining"
+      ]
+    },
+    {
       "id": "urn:epbc-tracker:added:2026/10775:2026-12-10",
       "url": "https://pubdiff.github.io/epbc-tracker/r/2026-10775",
       "title": "New referral: Lot 912 Midland Road, Bushmead Residential Development",
@@ -134,32 +199,6 @@
         "added",
         "WA",
         "Commercial Development"
-      ]
-    },
-    {
-      "id": "urn:epbc-tracker:added:2026/10654:2026-11-12",
-      "url": "https://pubdiff.github.io/epbc-tracker/r/2026-10654",
-      "title": "New referral: Meridien - Renewable Energy Hub and Data Centre",
-      "content_text": "Reference 2026/10654 - Jurisdiction: WA - Category: Energy Generation and Supply (renewable) - Type: Referral (S68) - Status: Referral Decision - Open for Public Comment",
-      "content_html": "<p>Reference 2026/10654 - Jurisdiction: WA - Category: Energy Generation and Supply (renewable) - Type: Referral (S68) - Status: Referral Decision - Open for Public Comment</p>",
-      "date_published": "2026-11-12T00:00:00Z",
-      "tags": [
-        "added",
-        "WA",
-        "Energy Generation and Supply (renewable)"
-      ]
-    },
-    {
-      "id": "urn:epbc-tracker:added:2026/10664:2026-11-12",
-      "url": "https://pubdiff.github.io/epbc-tracker/r/2026-10664",
-      "title": "New referral: Davis Road Recycling and Waste Management Facility Landfill Capping",
-      "content_text": "Reference 2026/10664 - Jurisdiction: WA - Category: Waste Management (non-sewerage) - Type: Referral (S68) - Status: Referral Decision Made",
-      "content_html": "<p>Reference 2026/10664 - Jurisdiction: WA - Category: Waste Management (non-sewerage) - Type: Referral (S68) - Status: Referral Decision Made</p>",
-      "date_published": "2026-11-12T00:00:00Z",
-      "tags": [
-        "added",
-        "WA",
-        "Waste Management (non-sewerage)"
       ]
     }
   ]

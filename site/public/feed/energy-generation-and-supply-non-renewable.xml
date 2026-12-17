@@ -6,28 +6,28 @@
     <atom:link href="https://pubdiff.github.io/epbc-tracker/feed/energy-generation-and-supply-non-renewable.xml" rel="self" type="application/rss+xml" />
     <description>EPBC Act referral changes in the Energy Generation and Supply (non-renewable) category.</description>
     <language>en-au</language>
-    <lastBuildDate>Thu, 10 Dec 2026 08:46:20 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 01:21:30 GMT</lastBuildDate>
     <copyright>EPBC referrals data © Commonwealth of Australia (DCCEEW). Feed CC-BY-4.0 pubdiff.</copyright>
+    <item>
+      <title>New referral: Liddell South Precinct Enabling Works</title>
+      <link>https://pubdiff.github.io/epbc-tracker/r/2026-10714</link>
+      <guid isPermaLink="false">urn:epbc-tracker:added:2026/10714:2026-12-17</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Reference 2026/10714 - Jurisdiction: NSW - Category: Energy Generation and Supply (non-renewable) - Type: Referral (S68) - Status: Awaiting Delegate Decision</description>
+    </item>
+    <item>
+      <title>New referral: North to East Australia Pipeline (Stage 2) - QLD Pipeline Section</title>
+      <link>https://pubdiff.github.io/epbc-tracker/r/2026-10736</link>
+      <guid isPermaLink="false">urn:epbc-tracker:added:2026/10736:2026-12-17</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Reference 2026/10736 - Jurisdiction: QLD - Category: Energy Generation and Supply (non-renewable) - Type: Referral (S68) - Status: Awaiting Delegate Decision</description>
+    </item>
     <item>
       <title>New referral: Roma Phase 8B Stage 2 Development</title>
       <link>https://pubdiff.github.io/epbc-tracker/r/2026-10646</link>
       <guid isPermaLink="false">urn:epbc-tracker:added:2026/10646:2026-11-12</guid>
       <pubDate>Thu, 12 Nov 2026 00:00:00 GMT</pubDate>
       <description>Reference 2026/10646 - Jurisdiction: QLD - Category: Energy Generation and Supply (non-renewable) - Type: Referral (S68) - Status: Assessment Commenced</description>
-    </item>
-    <item>
-      <title>New referral: Kerrawary Power Station - Lateral Gas Pipeline</title>
-      <link>https://pubdiff.github.io/epbc-tracker/r/2026-10685</link>
-      <guid isPermaLink="false">urn:epbc-tracker:added:2026/10685:2026-11-12</guid>
-      <pubDate>Thu, 12 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Reference 2026/10685 - Jurisdiction: NSW - Category: Energy Generation and Supply (non-renewable) - Type: Referral (S68) - Status: Awaiting Delegate Decision</description>
-    </item>
-    <item>
-      <title>New referral: Kerrawarry Power Station</title>
-      <link>https://pubdiff.github.io/epbc-tracker/r/2026-10686</link>
-      <guid isPermaLink="false">urn:epbc-tracker:added:2026/10686:2026-11-12</guid>
-      <pubDate>Thu, 12 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Reference 2026/10686 - Jurisdiction: NSW - Category: Energy Generation and Supply (non-renewable) - Type: Referral (S68) - Status: Awaiting Delegate Decision</description>
     </item>
   </channel>
 </rss>

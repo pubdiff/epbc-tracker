@@ -6,8 +6,43 @@
     <atom:link href="https://pubdiff.github.io/epbc-tracker/feed/wa.xml" rel="self" type="application/rss+xml" />
     <description>EPBC Act referral changes where the primary jurisdiction is WA.</description>
     <language>en-au</language>
-    <lastBuildDate>Thu, 10 Dec 2026 08:46:20 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 01:21:30 GMT</lastBuildDate>
     <copyright>EPBC referrals data © Commonwealth of Australia (DCCEEW). Feed CC-BY-4.0 pubdiff.</copyright>
+    <item>
+      <title>New referral: The Kariyarra Water Scheme</title>
+      <link>https://pubdiff.github.io/epbc-tracker/r/2026-10723</link>
+      <guid isPermaLink="false">urn:epbc-tracker:added:2026/10723:2026-12-17</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Reference 2026/10723 - Jurisdiction: WA - Category: Water Management and Use - Type: Referral (S68) - Status: Awaiting Delegate Decision</description>
+    </item>
+    <item>
+      <title>New referral: Mardie A - Mesquite Eradication and Pastoral Rehabilitation</title>
+      <link>https://pubdiff.github.io/epbc-tracker/r/2026-10727</link>
+      <guid isPermaLink="false">urn:epbc-tracker:added:2026/10727:2026-12-17</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Reference 2026/10727 - Jurisdiction: WA - Category: Agriculture and Forestry - Type: Referral (S68) - Status: Awaiting Delegate Decision</description>
+    </item>
+    <item>
+      <title>New referral: Clearing of rehabilitated vegetation for Jandabup Sand Quarry extension</title>
+      <link>https://pubdiff.github.io/epbc-tracker/r/2026-10746</link>
+      <guid isPermaLink="false">urn:epbc-tracker:added:2026/10746:2026-12-17</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Reference 2026/10746 - Jurisdiction: WA - Category: Mining - Type: Referral (S68) - Status: Awaiting Delegate Decision</description>
+    </item>
+    <item>
+      <title>New referral: Yanchep City Centre Development - Proposed Lots 2 and 3</title>
+      <link>https://pubdiff.github.io/epbc-tracker/r/2026-10782</link>
+      <guid isPermaLink="false">urn:epbc-tracker:added:2026/10782:2026-12-17</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Reference 2026/10782 - Jurisdiction: WA - Category: Residential Development - Type: Referral (S68) - Status: Referral Decision - Open for Public Comment</description>
+    </item>
+    <item>
+      <title>New referral: Abydos Mine Rehabilitation and Closure Phase</title>
+      <link>https://pubdiff.github.io/epbc-tracker/r/2026-10787</link>
+      <guid isPermaLink="false">urn:epbc-tracker:added:2026/10787:2026-12-17</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Reference 2026/10787 - Jurisdiction: WA - Category: Mining - Type: Referral (S68) - Status: Referral Decision - Open for Public Comment</description>
+    </item>
     <item>
       <title>New referral: Lot 912 Midland Road, Bushmead Residential Development</title>
       <link>https://pubdiff.github.io/epbc-tracker/r/2026-10775</link>
@@ -77,20 +112,6 @@
       <guid isPermaLink="false">urn:epbc-tracker:added:2026/10639:2026-11-12</guid>
       <pubDate>Thu, 12 Nov 2026 00:00:00 GMT</pubDate>
       <description>Reference 2026/10639 - Jurisdiction: WA - Category: Commercial Development - Type: Referral (S68) - Status: Referral Decision - Open for Public Comment</description>
-    </item>
-    <item>
-      <title>New referral: Meridien - Renewable Energy Hub and Data Centre</title>
-      <link>https://pubdiff.github.io/epbc-tracker/r/2026-10654</link>
-      <guid isPermaLink="false">urn:epbc-tracker:added:2026/10654:2026-11-12</guid>
-      <pubDate>Thu, 12 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Reference 2026/10654 - Jurisdiction: WA - Category: Energy Generation and Supply (renewable) - Type: Referral (S68) - Status: Referral Decision - Open for Public Comment</description>
-    </item>
-    <item>
-      <title>New referral: Davis Road Recycling and Waste Management Facility Landfill Capping</title>
-      <link>https://pubdiff.github.io/epbc-tracker/r/2026-10664</link>
-      <guid isPermaLink="false">urn:epbc-tracker:added:2026/10664:2026-11-12</guid>
-      <pubDate>Thu, 12 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Reference 2026/10664 - Jurisdiction: WA - Category: Waste Management (non-sewerage) - Type: Referral (S68) - Status: Referral Decision Made</description>
     </item>
   </channel>
 </rss>

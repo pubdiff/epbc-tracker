@@ -6,8 +6,15 @@
     <atom:link href="https://pubdiff.github.io/epbc-tracker/feed/vic.xml" rel="self" type="application/rss+xml" />
     <description>EPBC Act referral changes where the primary jurisdiction is VIC.</description>
     <language>en-au</language>
-    <lastBuildDate>Thu, 10 Dec 2026 08:46:20 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 01:21:30 GMT</lastBuildDate>
     <copyright>EPBC referrals data © Commonwealth of Australia (DCCEEW). Feed CC-BY-4.0 pubdiff.</copyright>
+    <item>
+      <title>New referral: Development of adjoining Battery Energy Storage System to existing Kerang Solar Plant</title>
+      <link>https://pubdiff.github.io/epbc-tracker/r/2026-10722</link>
+      <guid isPermaLink="false">urn:epbc-tracker:added:2026/10722:2026-12-17</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Reference 2026/10722 - Jurisdiction: VIC - Category: Energy Generation and Supply (renewable) - Type: Referral (S68) - Status: Awaiting Delegate Decision</description>
+    </item>
     <item>
       <title>New referral: Point Cook Industrial and Commercial subdivision</title>
       <link>https://pubdiff.github.io/epbc-tracker/r/2025-10184</link>
@@ -56,55 +63,6 @@
       <guid isPermaLink="false">urn:epbc-tracker:added:2026/10643:2026-11-12</guid>
       <pubDate>Thu, 12 Nov 2026 00:00:00 GMT</pubDate>
       <description>Reference 2026/10643 - Jurisdiction: VIC - Category: Energy Generation and Supply (renewable) - Type: Referral (S68) - Status: Assessment Approach Determined</description>
-    </item>
-    <item>
-      <title>New referral: In-situ cement additive trial</title>
-      <link>https://pubdiff.github.io/epbc-tracker/r/2026-10655</link>
-      <guid isPermaLink="false">urn:epbc-tracker:added:2026/10655:2026-11-12</guid>
-      <pubDate>Thu, 12 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Reference 2026/10655 - Jurisdiction: VIC - Category: Science and Research - Type: Referral (S68) - Status: Referral Decision Made</description>
-    </item>
-    <item>
-      <title>New referral: Montrose Quarry Extension</title>
-      <link>https://pubdiff.github.io/epbc-tracker/r/2026-10656</link>
-      <guid isPermaLink="false">urn:epbc-tracker:added:2026/10656:2026-11-12</guid>
-      <pubDate>Thu, 12 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Reference 2026/10656 - Jurisdiction: VIC - Category: Mining - Type: Referral (S68) - Status: Awaiting Delegate Decision</description>
-    </item>
-    <item>
-      <title>New referral: Darnum Battery Energy Storage System</title>
-      <link>https://pubdiff.github.io/epbc-tracker/r/2026-10658</link>
-      <guid isPermaLink="false">urn:epbc-tracker:added:2026/10658:2026-11-12</guid>
-      <pubDate>Thu, 12 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Reference 2026/10658 - Jurisdiction: VIC - Category: Energy Generation and Supply (renewable) - Type: Referral (S68) - Status: Awaiting Delegate Decision</description>
-    </item>
-    <item>
-      <title>New referral: Proposed commercial construction of a data centre</title>
-      <link>https://pubdiff.github.io/epbc-tracker/r/2026-10668</link>
-      <guid isPermaLink="false">urn:epbc-tracker:added:2026/10668:2026-11-12</guid>
-      <pubDate>Thu, 12 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Reference 2026/10668 - Jurisdiction: VIC - Category: Commercial Development - Type: Referral (S68) - Status: Awaiting Delegate Decision</description>
-    </item>
-    <item>
-      <title>New referral: Construction of a mixed use retail and residential development.</title>
-      <link>https://pubdiff.github.io/epbc-tracker/r/2026-10670</link>
-      <guid isPermaLink="false">urn:epbc-tracker:added:2026/10670:2026-11-12</guid>
-      <pubDate>Thu, 12 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Reference 2026/10670 - Jurisdiction: VIC - Category: Residential Development - Type: Referral (S68) - Status: Awaiting Delegate Decision</description>
-    </item>
-    <item>
-      <title>New referral: South East Leopold Growth Area – water infrastructure</title>
-      <link>https://pubdiff.github.io/epbc-tracker/r/2026-10674</link>
-      <guid isPermaLink="false">urn:epbc-tracker:added:2026/10674:2026-11-12</guid>
-      <pubDate>Thu, 12 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Reference 2026/10674 - Jurisdiction: VIC - Category: Residential Development - Type: Referral (S68) - Status: Awaiting Delegate Decision</description>
-    </item>
-    <item>
-      <title>New referral: Joel Joel Battery Energy Storage System Project</title>
-      <link>https://pubdiff.github.io/epbc-tracker/r/2026-10675</link>
-      <guid isPermaLink="false">urn:epbc-tracker:added:2026/10675:2026-11-12</guid>
-      <pubDate>Thu, 12 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Reference 2026/10675 - Jurisdiction: VIC - Category: Energy Generation and Supply (renewable) - Type: Referral (S68) - Status: Referral Decision - Open for Public Comment</description>
     </item>
   </channel>
 </rss>
